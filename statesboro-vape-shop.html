@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statesboro Vape Shop | Vapes, Glass &amp; More on Northside Dr E</title>
+<meta name="description" content="Statesboro Vape Shop in University Commons, 581 Northside Dr E #110. Disposable vapes, glass, accessories and more. 5.0 stars from 92 Google reviews. Open until 11 PM, midnight on weekends.">
+<meta name="theme-color" content="#0c0714">
+<meta property="og:title" content="Statesboro Vape Shop | 5.0★ on Google">
+<meta property="og:description" content="Vapes, glass and more in University Commons on Northside Dr E. Open late, 7 days.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0714'/%3E%3Ctext x='32' y='42' font-family='Arial Black,sans-serif' font-size='24' text-anchor='middle' fill='%2347f5c0'%3ESVS%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Statesboro Vape Shop","telephone":"+1-510-962-2974","address":{"@type":"PostalAddress","streetAddress":"581 Northside Dr E #110","addressLocality":"Statesboro","addressRegion":"GA","postalCode":"30458","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":32.438607,"longitude":-81.7652272},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"92"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"09:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"09:00","closes":"23:59"}],"areaServed":["Statesboro","Georgia Southern","Bulloch County"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: friendly, late-night, college-town vape shop that knows its regulars by name.
+IDEA: a glowing vapor cloud and a neon open sign.
+PICTURE: the shop's own aisle photo, slowly animated with Higgsfield AI, framed like a tall neon window, over a violet vapor loop.
+COLOUR and TYPE: night #0c0714, electric violet #8b5cff, mint #47f5c0, soft white. Unbounded + Inter Tight.
+LAYOUT: split hero (text left, tall framed video right), category cards from real photos, finder, stock texter, reviews, hours, map.
+*/
+:root{--ink:#0c0714;--ink2:#160e24;--line:#2c2140;--text:#f3effa;--mute:#a99dbf;--vio:#8b5cff;--mint:#47f5c0;--pink:#ff5cc8;--yel:#ffe066}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px;overflow-x:clip}
+body{background:var(--ink);color:var(--text);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.disp{font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;line-height:1;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.mint{color:var(--mint);text-shadow:0 0 22px rgba(71,245,192,.5)}.vio{color:#b49bff;text-shadow:0 0 22px rgba(139,92,255,.6)}
+#gate{position:fixed;inset:0;z-index:100;background:rgba(8,5,14,.96);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:24px}#gate.hide{display:none}
+.gate-card{max-width:430px;text-align:center;border:1px solid var(--line);background:var(--ink2);border-radius:22px;padding:36px 28px}
+.gate-card h2{font-size:40px;margin:18px 0 10px}.gate-card p{color:var(--mute);margin-bottom:22px}
+.gate-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}#gate-no-msg{display:none;margin-top:14px;color:#ff9fd6;font-size:14px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.logo .mk{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--vio),var(--mint));display:grid;place-items:center;font:800 13px Unbounded,sans-serif;color:var(--ink);box-shadow:0 0 22px rgba(139,92,255,.6)}
+.logo b{font:800 15px/1.05 Unbounded,sans-serif}.logo small{display:block;font:600 11px "Inter Tight",sans-serif;color:var(--mint);letter-spacing:.12em}
+nav{position:fixed;inset:0 0 auto;z-index:50;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+nav.solid{background:rgba(12,7,20,.88);backdrop-filter:blur(12px);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.nav-links{display:flex;gap:24px;align-items:center;font-weight:600;font-size:14px}.nav-links a{text-decoration:none;opacity:.85}.nav-links a:hover{opacity:1}
+@media(max-width:780px){.nav-links a:not(.btn){display:none}nav .logo small{display:none}nav .logo b{font-size:13px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 15px "Inter Tight",sans-serif;text-decoration:none;border-radius:999px;padding:13px 22px;min-height:46px;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.btn-main{background:var(--mint);color:var(--ink);box-shadow:0 0 26px rgba(71,245,192,.4)}.btn-main:hover{box-shadow:0 0 38px rgba(71,245,192,.7)}
+.btn-ghost{background:rgba(255,255,255,.07);color:var(--text);border:1px solid rgba(243,239,250,.25)}
+.btn-sm{padding:9px 16px;min-height:40px;font-size:13px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:110px 0 60px}
+.hero .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none;opacity:.5;mix-blend-mode:screen}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 80% 40%,rgba(139,92,255,.35),transparent 60%),radial-gradient(ellipse 50% 50% at 10% 90%,rgba(71,245,192,.14),transparent 60%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--ink))}
+.hero-glow{position:absolute;z-index:1;width:600px;height:600px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(71,245,192,.16),transparent 62%);transform:translate(-50%,-50%);opacity:0;transition:opacity .4s}
+.hero:hover .hero-glow{opacity:1}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:22px}.chip .st{color:var(--yel);letter-spacing:1px}
+.hero h1{font-size:clamp(44px,7.4vw,104px);text-wrap:balance}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(36px);filter:blur(8px);animation:wIn .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes wIn{to{opacity:1;transform:none;filter:none}}
+.lead{font-size:clamp(17px,2vw,20px);color:#ddd4ec;max-width:540px;margin:22px 0 30px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;font-size:14px;color:var(--mute)}.meta strong{display:block;color:var(--text);font-size:15px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mint);margin-right:6px;box-shadow:0 0 10px var(--mint)}.dot.closed{background:#ff6b8b;box-shadow:0 0 10px #ff6b8b}
+.cd{display:block;color:var(--yel);font-weight:700;font-size:13px;margin-top:2px}
+.win{position:relative;aspect-ratio:3/4;border-radius:28px;overflow:hidden;border:1px solid rgba(139,92,255,.6);box-shadow:0 0 0 6px rgba(139,92,255,.12),0 0 60px rgba(139,92,255,.45),0 30px 80px rgba(0,0,0,.6);transform:rotate(1.5deg);transition:transform .2s ease-out;background:var(--ink2)}
+.win img,.win video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.win .neon{position:absolute;top:16px;left:16px;z-index:2;font:800 13px Unbounded,sans-serif;color:var(--pink);text-shadow:0 0 8px var(--pink),0 0 20px var(--pink);border:2px solid var(--pink);box-shadow:0 0 12px var(--pink),inset 0 0 12px rgba(255,92,200,.5);border-radius:10px;padding:6px 12px;animation:flk 5s infinite;background:rgba(0,0,0,.35)}
+.win .neon.off{color:#7b6d8f;border-color:#7b6d8f;text-shadow:none;box-shadow:none;animation:none}
+@keyframes flk{0%,18%,22%,60%,64%,100%{opacity:1}20%,62%{opacity:.4}}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.win{max-width:420px;transform:none}}
+/* marquee */
+.marquee{background:linear-gradient(90deg,var(--vio),var(--mint));color:var(--ink);overflow:hidden;white-space:nowrap;padding:13px 0}
+.mq{display:inline-flex;gap:36px;animation:mq 30s linear infinite;font:800 20px Unbounded,sans-serif;text-transform:uppercase}
+.mq span::after{content:"✦";margin-left:36px;font-size:15px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head h2{font-size:clamp(34px,5.4vw,68px)}.head p{color:var(--mute);max-width:430px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);background:var(--ink2);text-decoration:none;transform-style:preserve-3d;transition:transform .15s ease-out,border-color .3s}
+.card:hover{border-color:var(--mint)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.card:hover img{transform:scale(1.06)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(12,7,20,.7) 60%,rgba(12,7,20,.97) 92%)}
+.card .glare{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(200,180,255,.28),transparent 45%);opacity:0;transition:opacity .3s;mix-blend-mode:overlay}.card:hover .glare{opacity:1}
+.card .cap{position:absolute;left:20px;right:20px;bottom:20px;z-index:3}
+.card h3{font:800 23px/1.1 Unbounded,sans-serif}.card p{color:#ddd4ec;font-size:15px;margin-top:8px;line-height:1.45}.card .more{display:inline-block;margin-top:12px;color:var(--mint);font-weight:700;font-size:14px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.grid{grid-template-columns:1fr}.card{aspect-ratio:4/3.6}}
+.finder{margin-top:44px;background:linear-gradient(135deg,#1d1233,#120b1f);border:1px solid var(--line);border-radius:24px;padding:28px}
+.finder h3{font:800 clamp(24px,3.2vw,36px)/1.05 Unbounded,sans-serif}.finder .sub{color:var(--mute);margin:8px 0 20px}
+.steps{display:flex;gap:8px;margin-bottom:18px}.steps i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .3s}.steps i.on{background:var(--mint);box-shadow:0 0 10px var(--mint)}
+.fq{font-weight:700;font-size:19px;margin-bottom:14px}.fo{display:flex;flex-wrap:wrap;gap:10px}
+.fo button{font:600 15px "Inter Tight",sans-serif;color:var(--text);background:rgba(255,255,255,.05);border:1px solid rgba(243,239,250,.2);border-radius:14px;padding:14px 18px;min-height:48px;cursor:pointer;transition:transform .15s,border-color .2s,background .2s}
+.fo button:hover,.fo button:focus-visible{border-color:var(--mint);background:rgba(71,245,192,.1);transform:translateY(-2px);outline:none}
+.fr{display:grid;gap:22px;align-items:center;grid-template-columns:150px 1fr;animation:wIn .6s forwards}
+.fr img{width:150px;height:150px;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
+.fr b{display:block;font:800 26px/1.1 Unbounded,sans-serif;color:var(--mint)}.fr p{color:#ddd4ec;margin:8px 0 14px}
+@media(max-width:560px){.fr{grid-template-columns:1fr}.fr img{width:100%;height:170px}}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.band{position:relative;overflow:hidden;background:linear-gradient(120deg,#22124a,#2d1660 55%,#140b2a)}
+.band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(71,245,192,.22),transparent 45%)}
+.band .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.band h2{font-size:clamp(34px,5.4vw,68px)}.band p{color:#e4dcf3;font-size:18px;margin-top:16px;max-width:520px}
+@media(max-width:860px){.band .wrap{grid-template-columns:1fr}}
+.asker{background:rgba(12,7,20,.6);border:1px solid rgba(243,239,250,.15);border-radius:22px;padding:24px}
+.asker label{display:block;font-weight:700;margin-bottom:10px}
+.asker textarea{width:100%;font:16px "Inter Tight",sans-serif;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--ink);color:var(--text);resize:vertical;min-height:96px}
+.asker textarea:focus{outline:2px solid var(--mint)}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.picks button{font:600 14px "Inter Tight",sans-serif;color:var(--text);background:rgba(255,255,255,.07);border:1px solid rgba(243,239,250,.2);border-radius:999px;padding:9px 15px;min-height:40px;cursor:pointer}
+.picks button:hover,.picks button:focus-visible{border-color:var(--yel);outline:none}
+.asker small{display:block;color:var(--mute);margin-top:12px;font-size:13px}
+/* rewards */
+.reward{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.punch{background:linear-gradient(135deg,#f3effa,#d9ccff);color:var(--ink);border-radius:22px;padding:26px;box-shadow:0 0 50px rgba(139,92,255,.35);transform:rotate(-2deg)}
+.punch h3{font:800 22px Unbounded,sans-serif}.punch p{color:#4a3d63;font-size:14px;margin-top:4px}
+.holes{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.holes button{aspect-ratio:1;border-radius:50%;border:2px dashed #8b5cff;background:transparent;font:800 13px Unbounded,sans-serif;color:#8b5cff;cursor:pointer;transition:transform .15s,background .2s}
+.holes button.on{background:var(--vio);color:#fff;border-style:solid;transform:scale(1.08)}
+.holes button.free{border-color:#0fa37a;color:#0fa37a}.holes button.free.on{background:#0fa37a;color:#fff}
+.punch .msg{margin-top:16px;font-weight:700;min-height:24px}
+@media(max-width:860px){.reward{grid-template-columns:1fr}.punch{transform:none}}
+/* reviews */
+.score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.score .n{font:800 96px/1 Unbounded,sans-serif;color:var(--mint);text-shadow:0 0 24px rgba(71,245,192,.5)}.score p{color:var(--mute)}.score p b{display:block;color:var(--yel);font-size:22px;letter-spacing:2px}
+.revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.rev{background:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:26px}
+.rev .st{color:var(--yel);letter-spacing:2px}.rev blockquote{font-size:18px;font-weight:600;line-height:1.4;margin:10px 0 14px}.rev cite{color:var(--mute);font-style:normal;font-size:14px}
+@media(max-width:760px){.revs{grid-template-columns:1fr}}
+/* gallery */
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;cursor:grab}.gal.drag{cursor:grabbing;scroll-snap-type:none}
+.gal figure{flex:0 0 min(64vw,340px);scroll-snap-align:start;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4;background:var(--ink2)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.gal figure:hover img{transform:scale(1.05)}
+.galc{display:flex;gap:10px}.galc button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--ink2);color:var(--text);font-size:20px;cursor:pointer}
+#lb{position:fixed;inset:0;z-index:90;background:rgba(5,3,9,.94);display:none;align-items:center;justify-content:center;padding:24px}#lb.on{display:flex}
+#lb img{max-height:86vh;max-width:92vw;border-radius:16px;box-shadow:0 0 60px rgba(139,92,255,.35)}
+#lb button{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--ink2);color:#fff;font-size:22px;cursor:pointer}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:32px}
+.panel h3{font:800 24px Unbounded,sans-serif;margin-bottom:12px}
+.addr{font-size:22px;font-weight:700}.addr-sub{color:var(--mute);margin-bottom:20px}
+.hours{width:100%;border-collapse:collapse;margin-top:20px}.hours td{padding:10px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;color:var(--mute);white-space:nowrap}
+.hours tr.today td{color:var(--mint);font-weight:700}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:360px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;filter:invert(.9) hue-rotate(200deg) saturate(.7)}
+@media(max-width:860px){.visit{grid-template-columns:1fr}.panel{padding:24px}}
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{background:var(--ink2);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+.faq summary{cursor:pointer;padding:18px 0;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px}
+.faq summary::after{content:"+";color:var(--mint);font-size:24px;flex:none}.faq details[open] summary::after{content:"\2212"}
+.faq details p{color:#ddd4ec;padding-bottom:18px}
+footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.notice{max-width:620px}
+.callbar{display:none}
+@media(max-width:780px){.callbar{display:flex;position:fixed;inset:auto 0 0;z-index:60;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(12,7,20,.96);border-top:1px solid var(--line)}.callbar a{flex:1}body{padding-bottom:72px}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:70;background:linear-gradient(90deg,var(--vio),var(--mint));box-shadow:0 0 10px var(--mint)}
+#cloud{position:fixed;inset:0;z-index:40;pointer-events:none}
+.mag{transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+@media(prefers-reduced-motion:reduce){.hero .bgv,.win video,#cloud,.hero-glow{display:none}.mq,.win .neon{animation:none}.reveal{opacity:1;transform:none}.hero h1 .w{animation:none;opacity:1;transform:none;filter:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
+<div class="gate-card">
+<span class="logo"><span class="mk">SVS</span><span><b>Statesboro<br>Vape Shop</b></span></span>
+<h2 id="gt" class="disp">21+ only</h2>
+<p>This site shows vape, tobacco and hemp products. You must be 21 or older to come in.</p>
+<div class="gate-btns"><button class="btn btn-main" id="gy">I'm 21 or older</button><button class="btn btn-ghost" id="gn">I'm under 21</button></div>
+<p id="gate-no-msg">Sorry, you have to be 21+ to view this site.</p>
+</div>
+</div>
+<div id="prog"></div><canvas id="cloud" aria-hidden="true"></canvas>
+<nav id="nav"><div class="wrap nav-in">
+<a class="logo" href="#top" aria-label="Statesboro Vape Shop home"><span class="mk">SVS</span><span><b>Statesboro Vape Shop</b><small>UNIVERSITY COMMONS</small></span></a>
+<div class="nav-links"><a href="#shop">Shop</a><a href="#rewards">Rewards</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a class="btn btn-main btn-sm" href="tel:+15109622974">Call (510) 962-2974</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+<video class="bgv" autoplay muted loop playsinline preload="auto" aria-hidden="true" src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_195215_fa448bb5-3743-4a15-9855-17721135963a.mp4"></video>
+<div class="hero-glow" id="hg"></div>
+<div class="wrap hero-grid">
+<div>
+<div class="chip"><span class="st">★★★★★</span> 5.0 on Google · 92 reviews</div>
+<h1 class="disp">Statesboro's <span class="mint">5-star</span> vape shop.</h1>
+<p class="lead">Walls of vapes, a full glass section and a crew that remembers your name. Find us in University Commons on Northside Dr E, open until 11 PM and until midnight on weekends.</p>
+<div class="ctas">
+<a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&destination=Statesboro+Vape+Shop+581+Northside+Dr+E+%23110+Statesboro+GA+30458">Get directions →</a>
+<a class="btn btn-ghost" href="#shop">See what we carry</a>
+</div>
+<div class="meta">
+<div><strong><span class="dot"></span><span class="stt">Open 7 days</span></strong><span class="sh"></span><span class="cd"></span></div>
+<div><strong>581 Northside Dr E #110</strong><span>University Commons</span></div>
+<div><strong>(510) 962-2974</strong><span>Call ahead</span></div>
+</div>
+</div>
+<div class="win" id="win">
+<span class="neon" id="neon">OPEN</span>
+<img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SVGAY7kiqQEiZ0NGNfuwSxJ5fCuOB9Z-I9JTrq-3uwEsLNqxqeqql9HB8OsAtxvFnNDYEnnJhstDqcwNJGRQ0y_TnrZVSk0K1WRAIwprJ7O0dI5NBZaodhn4skuBhL-dvM4w4I=w900" alt="Inside Statesboro Vape Shop: vape wall, coolers and glass cases">
+<video autoplay muted loop playsinline preload="auto" aria-hidden="true" src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_195215_12bb90d1-4ac4-4e74-8cae-633d825f3166.mp4"></video>
+</div>
+</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="mq">
+<span>Disposables</span><span>E-juice</span><span>Glass</span><span>Water pipes</span><span>Accessories</span><span>Hemp</span><span>Rewards</span><span>Open late</span>
+<span>Disposables</span><span>E-juice</span><span>Glass</span><span>Water pipes</span><span>Accessories</span><span>Hemp</span><span>Rewards</span><span>Open late</span>
+</div></div>
+
+<section id="shop"><div class="wrap">
+<div class="head reveal"><h2 class="disp">What's on<br>the <span class="vio">wall</span></h2><p>Real photos from inside the shop. Tap a card to text the shop and check stock before you come by.</p></div>
+<div class="grid">
+<a class="card reveal" href="#ask" data-ask="disposable vapes"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDYb1_Yo6uAGJWMC6v4mZu9PHq6AaaPt4o3V7K1akcG-qTISwIpZSwl0K_1YouCH8f8l1rcgMGsQ-zf9f5hbf0UvmZl3x1xBbN2g18LaZ7oIQsUD6V8aj8LjtZdB52qIdYAzH1ejS4QgiP=w800" alt="Wall of disposable vapes" loading="lazy"><span class="glare"></span><div class="cap"><h3>Disposable vapes</h3><p>A full wall of disposables in more flavors than you can count.</p><span class="more">Check a flavor →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="glass / water pipes"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMHT5kR4cOIA3YgicUVZOh7hIVMey_nlYR3aF5A0gA7CzAvZmZS08Nt1iHG-6z_zASuqEtWCaM5TP9bAAf8Ekh9raQtz5hQw8829542V_b6ntxIn6M9iHABITqHH75jZjB83JSTQ=w800" alt="Tall glass water pipe on display" loading="lazy"><span class="glare"></span><div class="cap"><h3>Glass &amp; water pipes</h3><p>Tall statement pieces, colored glass and everyday pipes.</p><span class="more">Ask about a piece →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="glass"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0K1oKBHeMLM2_ngctiZIqZPrcSQC3I9DcjUCl8b4P5D-Nj2OevkblrO5mkbqYcCscDHoEp9ADRJuUGPWGbWqVcIrDSuXXOBESHVN_Vq7tb1jaQufYieGwBy4lvdRecTBU010a=w800" alt="Glass shelves with colorful pieces" loading="lazy"><span class="glare"></span><div class="cap"><h3>The glass shelves</h3><p>Shelves of glass in every color and shape.</p><span class="more">Ask what's new →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="accessories"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SulwLnikl5cPioGQvdm_aLWVgz-dxyXvkiSStMYjtkJplsg5aU78BlKmie0Z_LO3IYsnZj3LAi0Ck6Anx0CnLQ1Pgd9gNf8FJwmzaQf3M0FPzL7cQMm75w_v7p9pgbkvlFhGqc=w800" alt="Accessories on the wall" loading="lazy"><span class="glare"></span><div class="cap"><h3>Accessories</h3><p>Lighters, cases, cleaners and the small stuff you always need.</p><span class="more">Check stock →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="gummies / hemp"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8SbRGD3I08oq-rkcqL47lTd3e0E2f-ShYeM97RTn-GiqYxBVqi5JC8_zT0U27-J3EvZ1cXnWrEgqgV5ACHiLe5cETr8fv4eoUwOOGbm6B8LvQbQzn6vNv37ZzA8xTMTrTCR23-w=w800" alt="Wall of colorful packaged products" loading="lazy"><span class="glare"></span><div class="cap"><h3>And a whole lot more</h3><p>Gummies, hemp products and more on the back wall.</p><span class="more">Ask what's in →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="something you don't have"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLsqOvMJSwkvLZkfuaFtAPyJIeztoobpEvAcj1IVkJbLKKDCHX9ndDBKx0XWyCDYv1LHeT_tpAtHY5IXg00DpqBDHOGLVvS_bgf6SiezSDiIjqLykb6nNXr3FWEddRm0SWcNPS=w800" alt="Display shelves with glass and collectibles" loading="lazy"><span class="glare"></span><div class="cap"><h3>Don't see it?</h3><p>Customers say if it's not on the shelf, the crew will find it or get it in.</p><span class="more">Ask us to order it →</span></div></a>
+</div>
+<div class="finder reveal" id="finder" aria-live="polite">
+<h3>Find your <span class="mint">next hit</span></h3>
+<p class="sub">Three taps and we'll write the text to the shop for you.</p>
+<div class="steps"><i class="on"></i><i></i><i></i></div>
+<div id="fb"></div>
+</div>
+</div></section>
+
+<section class="band" id="ask"><div class="wrap">
+<div class="reveal"><h2 class="disp">Got it<br><span class="mint">in stock?</span></h2><p>Save the trip. Type the flavor or piece you want and text it to the shop. They'll let you know if it's on the shelf.</p></div>
+<div class="asker reveal">
+<label for="at">What are you looking for?</label>
+<textarea id="at" maxlength="300" placeholder="Brand, flavor, piece…"></textarea>
+<div class="picks" id="pk"></div>
+<div class="row"><a class="btn btn-main" id="as" href="sms:+15109622974">Text the shop →</a><a class="btn btn-ghost" href="tel:+15109622974">Or call</a></div>
+<small>Opens your text app with the message ready to send to (510) 962-2974.</small>
+</div>
+</div></section>
+
+<section id="rewards"><div class="wrap reward">
+<div class="reveal"><h2 class="disp" style="font-size:clamp(34px,5.4vw,68px)">Buy 5.<br><span class="mint">Get 1 free.</span></h2><p style="color:var(--mute);margin-top:16px;max-width:440px">Customers mention a rewards card: buy 5 vapes and the 6th is on the house. Ask at the counter for yours. Tap the card to see how it works.</p></div>
+<div class="punch reveal" id="punch">
+<h3>Rewards card</h3><p>Statesboro Vape Shop · tap a hole</p>
+<div class="holes" id="holes"></div>
+<div class="msg" id="pmsg">0 of 5 punched</div>
+</div>
+</div></section>
+
+<section id="reviews" style="padding-top:30px"><div class="wrap">
+<div class="head reveal"><div class="score"><div class="n"><span data-count="5" data-dec="1">0</span></div><p><b>★★★★★</b>92 Google reviews</p></div><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Statesboro+Vape+Shop+581+Northside+Dr+E+Statesboro+GA">Read them on Google →</a></div>
+<div class="revs">
+<div class="rev reveal"><div class="st">★★★★★</div><blockquote>Hands down the best customer service and prices are great!</blockquote><cite>Chad M. · Google review</cite></div>
+<div class="rev reveal"><div class="st">★★★★★</div><blockquote>Omar remembers his customers and always remembers the last conversation we had.</blockquote><cite>Google review</cite></div>
+<div class="rev reveal"><div class="st">★★★★★</div><blockquote>These guys are awesome and knowledgeable!! Highly recommend.</blockquote><cite>Rachel L. · Google review</cite></div>
+<div class="rev reveal"><div class="st">★★★★★</div><blockquote>Madison is also amazing; she answered all 50,000 questions with ease and grace.</blockquote><cite>Esther G. · Google review</cite></div>
+</div>
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap">
+<div class="head reveal"><h2 class="disp">Take a look<br><span class="vio">inside</span></h2><div class="galc"><button id="gp" aria-label="Previous photo">←</button><button id="gnx" aria-label="Next photo">→</button></div></div>
+<div class="gal" id="gal"><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SVGAY7kiqQEiZ0NGNfuwSxJ5fCuOB9Z-I9JTrq-3uwEsLNqxqeqql9HB8OsAtxvFnNDYEnnJhstDqcwNJGRQ0y_TnrZVSk0K1WRAIwprJ7O0dI5NBZaodhn4skuBhL-dvM4w4I=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SVGAY7kiqQEiZ0NGNfuwSxJ5fCuOB9Z-I9JTrq-3uwEsLNqxqeqql9HB8OsAtxvFnNDYEnnJhstDqcwNJGRQ0y_TnrZVSk0K1WRAIwprJ7O0dI5NBZaodhn4skuBhL-dvM4w4I=w1600" alt="Store interior at Statesboro Vape Shop" loading="lazy"></figure><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDYb1_Yo6uAGJWMC6v4mZu9PHq6AaaPt4o3V7K1akcG-qTISwIpZSwl0K_1YouCH8f8l1rcgMGsQ-zf9f5hbf0UvmZl3x1xBbN2g18LaZ7oIQsUD6V8aj8LjtZdB52qIdYAzH1ejS4QgiP=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDYb1_Yo6uAGJWMC6v4mZu9PHq6AaaPt4o3V7K1akcG-qTISwIpZSwl0K_1YouCH8f8l1rcgMGsQ-zf9f5hbf0UvmZl3x1xBbN2g18LaZ7oIQsUD6V8aj8LjtZdB52qIdYAzH1ejS4QgiP=w1600" alt="Vape wall at Statesboro Vape Shop" loading="lazy"></figure><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMHT5kR4cOIA3YgicUVZOh7hIVMey_nlYR3aF5A0gA7CzAvZmZS08Nt1iHG-6z_zASuqEtWCaM5TP9bAAf8Ekh9raQtz5hQw8829542V_b6ntxIn6M9iHABITqHH75jZjB83JSTQ=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMHT5kR4cOIA3YgicUVZOh7hIVMey_nlYR3aF5A0gA7CzAvZmZS08Nt1iHG-6z_zASuqEtWCaM5TP9bAAf8Ekh9raQtz5hQw8829542V_b6ntxIn6M9iHABITqHH75jZjB83JSTQ=w1600" alt="Glass water pipe at Statesboro Vape Shop" loading="lazy"></figure><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLsqOvMJSwkvLZkfuaFtAPyJIeztoobpEvAcj1IVkJbLKKDCHX9ndDBKx0XWyCDYv1LHeT_tpAtHY5IXg00DpqBDHOGLVvS_bgf6SiezSDiIjqLykb6nNXr3FWEddRm0SWcNPS=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLsqOvMJSwkvLZkfuaFtAPyJIeztoobpEvAcj1IVkJbLKKDCHX9ndDBKx0XWyCDYv1LHeT_tpAtHY5IXg00DpqBDHOGLVvS_bgf6SiezSDiIjqLykb6nNXr3FWEddRm0SWcNPS=w1600" alt="Display shelves at Statesboro Vape Shop" loading="lazy"></figure><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0K1oKBHeMLM2_ngctiZIqZPrcSQC3I9DcjUCl8b4P5D-Nj2OevkblrO5mkbqYcCscDHoEp9ADRJuUGPWGbWqVcIrDSuXXOBESHVN_Vq7tb1jaQufYieGwBy4lvdRecTBU010a=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0K1oKBHeMLM2_ngctiZIqZPrcSQC3I9DcjUCl8b4P5D-Nj2OevkblrO5mkbqYcCscDHoEp9ADRJuUGPWGbWqVcIrDSuXXOBESHVN_Vq7tb1jaQufYieGwBy4lvdRecTBU010a=w1600" alt="Glass shelves at Statesboro Vape Shop" loading="lazy"></figure><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SBWpOVN5evj6UUQaSLmqLAOppyYY538iGSLhJGUsHGU2jBussA_N7M6FPCPsvR1ClNemfMGEo8R3VKwp616RndeQtnVuoVP41-MEcUSV4xHUMp0Xh6lJsoYc93V5AQ6RfXc4wL=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SBWpOVN5evj6UUQaSLmqLAOppyYY538iGSLhJGUsHGU2jBussA_N7M6FPCPsvR1ClNemfMGEo8R3VKwp616RndeQtnVuoVP41-MEcUSV4xHUMp0Xh6lJsoYc93V5AQ6RfXc4wL=w1600" alt="Glass case at Statesboro Vape Shop" loading="lazy"></figure><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SulwLnikl5cPioGQvdm_aLWVgz-dxyXvkiSStMYjtkJplsg5aU78BlKmie0Z_LO3IYsnZj3LAi0Ck6Anx0CnLQ1Pgd9gNf8FJwmzaQf3M0FPzL7cQMm75w_v7p9pgbkvlFhGqc=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SulwLnikl5cPioGQvdm_aLWVgz-dxyXvkiSStMYjtkJplsg5aU78BlKmie0Z_LO3IYsnZj3LAi0Ck6Anx0CnLQ1Pgd9gNf8FJwmzaQf3M0FPzL7cQMm75w_v7p9pgbkvlFhGqc=w1600" alt="Accessories at Statesboro Vape Shop" loading="lazy"></figure><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8SbRGD3I08oq-rkcqL47lTd3e0E2f-ShYeM97RTn-GiqYxBVqi5JC8_zT0U27-J3EvZ1cXnWrEgqgV5ACHiLe5cETr8fv4eoUwOOGbm6B8LvQbQzn6vNv37ZzA8xTMTrTCR23-w=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8SbRGD3I08oq-rkcqL47lTd3e0E2f-ShYeM97RTn-GiqYxBVqi5JC8_zT0U27-J3EvZ1cXnWrEgqgV5ACHiLe5cETr8fv4eoUwOOGbm6B8LvQbQzn6vNv37ZzA8xTMTrTCR23-w=w1600" alt="Back wall at Statesboro Vape Shop" loading="lazy"></figure><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q2RolDDI_lHA6mcssVMqzWQmyg2Z6YsvIWxoVHYo5Enxh_hH0Tk_dkveUu5di15T0qmRcwK4c-ToGII3PKouC2cqN_Im03j_riy7YuGlwqin5cRiY-FTn5cODZkqAobyFYfkk=w700" data-big="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q2RolDDI_lHA6mcssVMqzWQmyg2Z6YsvIWxoVHYo5Enxh_hH0Tk_dkveUu5di15T0qmRcwK4c-ToGII3PKouC2cqN_Im03j_riy7YuGlwqin5cRiY-FTn5cODZkqAobyFYfkk=w1600" alt="Front door at Statesboro Vape Shop" loading="lazy"></figure></div>
+</div></section>
+
+<section id="visit" style="padding-top:30px"><div class="wrap">
+<div class="head reveal"><h2 class="disp">Come see us in<br><span class="mint">University Commons</span></h2><p>581 Northside Dr E, Suite 110, Statesboro.</p></div>
+<div class="visit">
+<div class="panel reveal">
+<h3>Statesboro Vape Shop</h3>
+<p style="margin-bottom:14px;color:var(--mute)"><strong style="color:var(--text)"><span class="dot"></span><span class="stt">…</span></strong> <span class="cd" style="display:inline"></span></p>
+<div class="addr">581 Northside Dr E #110</div><div class="addr-sub">University Commons · Statesboro, GA 30458</div>
+<div class="row"><a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&destination=Statesboro+Vape+Shop+581+Northside+Dr+E+%23110+Statesboro+GA+30458">Directions →</a><a class="btn btn-ghost" href="tel:+15109622974">(510) 962-2974</a></div>
+<table class="hours" id="hrs"></table>
+</div>
+<div class="map reveal"><iframe loading="lazy" title="Map to Statesboro Vape Shop" src="https://maps.google.com/maps?q=Statesboro%20Vape%20Shop%2C%20581%20Northside%20Dr%20E%20%23110%2C%20Statesboro%2C%20GA%2030458&z=15&output=embed"></iframe></div>
+</div>
+</div></section>
+
+<section id="faq" style="padding-top:30px"><div class="wrap">
+<div class="head reveal"><h2 class="disp">Quick <span class="mint">answers</span></h2></div>
+<div class="faq">
+<details class="reveal"><summary>Where is Statesboro Vape Shop?</summary><p>581 Northside Dr E, Suite 110, in University Commons, Statesboro, GA 30458. Call (510) 962-2974.</p></details>
+<details class="reveal"><summary>How late are you open?</summary><p>9 AM to 11 PM Sunday through Thursday, and 9 AM to midnight on Friday and Saturday.</p></details>
+<details class="reveal"><summary>Do you have a rewards program?</summary><p>Customers mention a rewards card: buy 5 vapes, get 1 free. Ask at the counter for the current deal.</p></details>
+<details class="reveal"><summary>Can you order something you don't have?</summary><p>Customers say the crew will find it or get it in. <a href="#ask">Text the shop</a> with what you're after.</p></details>
+<details class="reveal"><summary>Do I need to be 21?</summary><p>Yes. You must be 21 or older with a valid ID to buy vape, tobacco or hemp products.</p></details>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div><span class="logo"><span class="mk">SVS</span><span><b>Statesboro Vape Shop</b><small>UNIVERSITY COMMONS</small></span></span><p style="margin-top:14px">581 Northside Dr E #110, Statesboro, GA 30458 · <a href="tel:+15109622974">(510) 962-2974</a></p></div>
+<div class="notice">You must be 21+ with a valid ID to buy vape, tobacco or hemp products. Warning: some products contain nicotine, an addictive chemical. Products are not meant to diagnose, treat or cure any disease.<br><br>© <span id="yr"></span> Statesboro Vape Shop · Statesboro, GA</div>
+</div></footer>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button aria-label="Close">✕</button><img alt=""></div>
+<div class="callbar"><a class="btn btn-main" href="tel:+15109622974">📞 Call</a><a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Statesboro+Vape+Shop+581+Northside+Dr+E+%23110+Statesboro+GA+30458">Directions</a></div>
+
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(pointer:fine)').matches,PHONE='+15109622974';
+const g=document.getElementById('gate');let ok=false;try{ok=localStorage.getItem('svs21')==='1'}catch(e){}if(ok)g.classList.add('hide');
+document.getElementById('gy').onclick=()=>{g.classList.add('hide');try{localStorage.setItem('svs21','1')}catch(e){}};
+document.getElementById('gn').onclick=()=>{document.getElementById('gate-no-msg').style.display='block'};
+document.getElementById('yr').textContent=new Date().getFullYear();
+const nav=document.getElementById('nav'),prog=document.getElementById('prog');
+addEventListener('scroll',()=>{nav.classList.toggle('solid',scrollY>40);const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const h1=document.querySelector('.hero h1');
+if(h1&&!RM){let i=0;[...h1.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t||/^\s+$/.test(t)){f.append(t);return}const s=document.createElement('span');s.className='w';s.textContent=t;s.style.animationDelay=(.15+i++*.1)+'s';f.append(s)});n.replaceWith(f)}else{n.classList.add('w');n.style.animationDelay=(.15+i++*.1)+'s'}})}
+/* videos: hide on error */
+document.querySelectorAll('video').forEach(v=>v.addEventListener('error',()=>v.remove()));
+/* hours */
+const H={0:[9,23],1:[9,23],2:[9,23],3:[9,23],4:[9,23],5:[9,24],6:[9,24]};
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const fmt=x=>{if(x===24)return '12 AM';const h=Math.floor(x),m=Math.round((x-h)*60),ap=h>=12?'PM':'AM',hh=((h+11)%12)+1;return hh+(m?':'+String(m).padStart(2,'0'):'')+' '+ap};
+const hrs=document.getElementById('hrs');
+hrs.innerHTML=[1,2,3,4,5,6,0].map(d=>'<tr data-d="'+d+'"><td>'+DN[d]+'</td><td>'+fmt(H[d][0])+' – '+fmt(H[d][1])+'</td></tr>').join('');
+const dur=m=>Math.floor(m/60)+'h '+(m%60)+'m',neon=document.getElementById('neon');
+function tick(){let n;try{n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}))}catch(e){n=new Date()}
+const d=n.getDay(),t=n.getHours()+n.getMinutes()/60,[o,c]=H[d],open=t>=o&&t<c;
+const cd=open?'Closes in '+dur(Math.round((c-t)*60)):'Opens in '+dur(Math.round((o-t)*60));
+document.querySelectorAll('.dot').forEach(e=>e.classList.toggle('closed',!open));
+document.querySelectorAll('.stt').forEach(e=>e.textContent=open?'Open now':'Closed now');
+document.querySelectorAll('.sh').forEach(e=>e.textContent='Today '+fmt(o)+' – '+fmt(c));
+document.querySelectorAll('.cd').forEach(e=>e.textContent=(e.style.display==='inline'?'· ':'')+cd);
+neon.textContent=open?'OPEN':'CLOSED';neon.classList.toggle('off',!open);
+hrs.querySelectorAll('tr').forEach(r=>r.classList.toggle('today',+r.dataset.d===d))}
+tick();setInterval(tick,30000);
+/* ask */
+const at=document.getElementById('at'),as=document.getElementById('as');
+const sms=m=>'sms:'+PHONE+(/iPhone|iPad|Mac/.test(navigator.userAgent)?'&':'?')+'body='+encodeURIComponent(m);
+const upd=()=>{as.href=sms('Hi Statesboro Vape Shop! Do you have '+(at.value.trim()||'…')+' in stock?')};at.addEventListener('input',upd);upd();
+const pk=document.getElementById('pk');
+pk.innerHTML=['A disposable flavor','E-juice','Water pipe','Hand pipe','Gummies','Rewards card'].map(p=>'<button type="button">'+p+'</button>').join('');
+pk.addEventListener('click',e=>{const b=e.target.closest('button');if(b){at.value=b.textContent;upd();at.focus()}});
+document.querySelectorAll('.card[data-ask]').forEach(c=>c.addEventListener('click',()=>{at.value=c.dataset.ask;upd()}));
+/* finder */
+const FB=document.getElementById('fb'),ST=document.querySelectorAll('.steps i'),cimg=[...document.querySelectorAll('.card img')];
+const Q=[{q:"What are you shopping for?",o:[["A vape","vape"],["Glass","glass"],["Accessories","acc"],["Something else","other"]]},
+{q:"What's the vibe?",o:[["Fruity","fruity"],["Icy / menthol","icy"],["Surprise me","new"]]},
+{q:"When are you coming by?",o:[["Right now","now"],["Later today","later"],["This weekend","weekend"]]}];
+const R={vape:["Disposable vapes",0,"A full wall of disposables. Tell them the flavor you want."],glass:["Glass & water pipes",1,"Tall statement pieces down to everyday pipes."],acc:["Accessories",3,"Lighters, cases, cleaners and the rest."],other:["Something special",5,"Not on the shelf? Ask and they'll try to get it in."]};
+const vibe={fruity:"something fruity",icy:"something icy",new:"something new I haven't tried"},when={now:"right now",later:"later today",weekend:"this weekend"};
+let A=[];
+function draw(){ST.forEach((s,i)=>s.classList.toggle('on',i<=Math.min(A.length,2)));
+if(A.length<3){const q=Q[A.length];FB.innerHTML='<div class="fq">'+q.q+'</div><div class="fo">'+q.o.map(o=>'<button type="button" data-v="'+o[1]+'">'+o[0]+'</button>').join('')+'</div>';return}
+const r=R[A[0]],src=cimg[r[1]]?cimg[r[1]].src:'';
+FB.innerHTML='<div class="fr"><img src="'+src+'" alt=""><div><b>'+r[0]+'</b><p>'+r[2]+'</p><div class="row"><a class="btn btn-main" id="ft">Text the shop →</a><button class="btn btn-ghost" type="button" id="fa">Start over</button></div></div></div>';
+document.getElementById('ft').href=sms('Hi! I\'m coming by '+when[A[2]]+'. Looking for '+r[0].toLowerCase()+', '+vibe[A[1]]+'. What do you recommend?');
+document.getElementById('fa').onclick=()=>{A=[];draw()}}
+FB.addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b){A.push(b.dataset.v);draw()}});draw();
+/* punch card */
+const ho=document.getElementById('holes'),pm=document.getElementById('pmsg');let pc=0;
+ho.innerHTML=[1,2,3,4,5,6].map(i=>'<button type="button" class="'+(i===6?'free':'')+'" aria-label="'+(i===6?'Free vape':'Vape '+i)+'">'+(i===6?'FREE':i)+'</button>').join('');
+const hb=[...ho.children];
+function pr(){hb.forEach((b,i)=>b.classList.toggle('on',i<pc));pm.textContent=pc<5?pc+' of 5 punched':(pc===5?'Card full! Your next vape is free.':'Free vape claimed. Start a new card!')}
+ho.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pc=pc>=6?0:pc+1;pr()});pr();
+/* counters */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now();cio.unobserve(el);(function f(t){const k=Math.min(1,(t-t0)/1300);el.textContent=(to*(1-Math.pow(1-k,3))).toFixed(dec);if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>RM?el.textContent=(+el.dataset.count).toFixed(+(el.dataset.dec||0)):cio.observe(el));
+/* gallery */
+const gal=document.getElementById('gal');const step=d=>{const f=gal.querySelector('figure');gal.scrollBy({left:d*((f?f.offsetWidth:300)+14),behavior:'smooth'})};
+document.getElementById('gp').onclick=()=>step(-1);document.getElementById('gnx').onclick=()=>step(1);
+let dn=false,sx=0,sl=0,mv=false;
+gal.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn=true;mv=false;sx=e.clientX;sl=gal.scrollLeft;gal.classList.add('drag')});
+addEventListener('pointerup',()=>{dn=false;gal.classList.remove('drag')});
+gal.addEventListener('pointermove',e=>{if(!dn)return;const d=e.clientX-sx;if(Math.abs(d)>5)mv=true;gal.scrollLeft=sl-d});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+gal.querySelectorAll('img').forEach(im=>im.addEventListener('click',()=>{if(mv)return;lbi.src=im.dataset.big||im.src;lbi.alt=im.alt;lb.classList.add('on')}));
+lb.addEventListener('click',e=>{if(e.target!==lbi)lb.classList.remove('on')});addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+/* hero glow, window tilt */
+const hero=document.querySelector('.hero'),hg=document.getElementById('hg'),win=document.getElementById('win');
+if(fine&&!RM){hero.addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();hg.style.left=(e.clientX-r.left)+'px';hg.style.top=(e.clientY-r.top)+'px';const x=e.clientX/r.width-.5,y=(e.clientY-r.top)/r.height-.5;win.style.transform='perspective(1000px) rotateY('+(x*-10)+'deg) rotateX('+(y*8)+'deg) rotate(1.5deg)'});hero.addEventListener('mouseleave',()=>win.style.transform='')}
+if(fine&&!RM)document.querySelectorAll('.card').forEach(cd=>{cd.addEventListener('mousemove',e=>{const r=cd.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;cd.style.transform='perspective(900px) rotateY('+((x-.5)*10)+'deg) rotateX('+((.5-y)*10)+'deg) translateY(-4px)';cd.style.setProperty('--gx',x*100+'%');cd.style.setProperty('--gy',y*100+'%')});cd.addEventListener('mouseleave',()=>cd.style.transform='')});
+if(fine&&!RM)document.querySelectorAll('.ctas .btn').forEach(b=>{b.classList.add('mag');b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.25)+'px,'+((e.clientY-r.top-r.height/2)*.35)+'px)'});b.addEventListener('mouseleave',()=>b.style.transform='')});
+/* vapor trail, tinted violet/mint */
+const cv=document.getElementById('cloud');
+if(fine&&!RM){const c=cv.getContext('2d');let W,Hh,P=[];const rs=()=>{W=cv.width=innerWidth;Hh=cv.height=innerHeight};rs();addEventListener('resize',rs);let lx=0,ly=0,tc=0;
+addEventListener('mousemove',e=>{const d=Math.hypot(e.clientX-lx,e.clientY-ly);lx=e.clientX;ly=e.clientY;if(d>2&&P.length<110)P.push({x:e.clientX,y:e.clientY,r:6+Math.random()*8,a:.2,vx:(Math.random()-.5)*.6,vy:-.4-Math.random()*.6,h:(tc++%2)})},{passive:true});
+(function loop(){c.clearRect(0,0,W,Hh);for(let i=P.length-1;i>=0;i--){const p=P[i];p.x+=p.vx;p.y+=p.vy;p.r+=.55;p.a-=.004;if(p.a<=0){P.splice(i,1);continue}const col=p.h?'190,170,255':'170,255,225';const gr=c.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);gr.addColorStop(0,'rgba('+col+','+p.a+')');gr.addColorStop(1,'rgba('+col+',0)');c.fillStyle=gr;c.beginPath();c.arc(p.x,p.y,p.r,0,7);c.fill()}requestAnimationFrame(loop)})()}
+}
+</script>
+</body>
+</html>
