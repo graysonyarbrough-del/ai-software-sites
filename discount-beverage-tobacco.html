@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discount Beverage &amp; Tobacco | Tobacco, Vapes &amp; Cold Drinks in Statesboro, GA</title>
+<meta name="description" content="Discount Beverage & Tobacco on Northside Dr E in Statesboro, GA. Cigarettes, cigars, cigarillos, dip, chew, loose tobacco, vapes, papers, pipes, cold drinks, coffee and gas. Open 7 days.">
+<meta name="theme-color" content="#160f0a">
+<meta property="og:title" content="Discount Beverage & Tobacco | Statesboro, GA">
+<meta property="og:description" content="Everything tobacco at discount prices on Northside Dr E. Open 7 days.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2a33a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-weight='bold' font-size='30' text-anchor='middle' fill='%23160f0a'%3EDB%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ConvenienceStore","name":"Discount Beverage & Tobacco","telephone":"+1-912-489-0241","address":{"@type":"PostalAddress","streetAddress":"1285 Northside Dr E","addressLocality":"Statesboro","addressRegion":"GA","postalCode":"30458","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":32.4475119,"longitude":-81.7720218},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"10:00","closes":"21:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"10:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"12:00","closes":"20:00"}],"areaServed":["Statesboro","Bulloch County","Georgia Southern"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: old-school Southern tobacconist with discount-store swagger: warm, plain, proud of its prices.
+IDEA: a hand-painted tobacco shop sign and a price tag.
+PICTURE: slow cigar smoke in amber light (Higgsfield AI video), product shots made with Higgsfield.
+COLOUR and TYPE: tobacco brown, amber, cream, price-tag red. Alfa Slab One + Inter Tight.
+LAYOUT: full-bleed hero, price-tag category cards, stock checker, hours, map.
+*/
+:root{--ink:#160f0a;--ink2:#22180f;--line:#3a2a1c;--cream:#f4e9d8;--mute:#bba996;--amber:#f2a33a;--amber2:#ffcd6b;--red:#d6402b;--green:#7ad35a}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{background:var(--ink);color:var(--cream);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.slab{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1;letter-spacing:.005em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.amb{color:var(--amber);text-shadow:0 0 22px rgba(242,163,58,.45)}
+/* gate */
+#gate{position:fixed;inset:0;z-index:100;background:rgba(14,9,6,.96);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:24px}
+#gate.hide{display:none}
+.gate-card{max-width:430px;text-align:center;border:1px solid var(--line);background:var(--ink2);border-radius:22px;padding:36px 28px}
+.gate-card h2{font-size:44px;margin:16px 0 10px}.gate-card p{color:var(--mute);margin-bottom:22px}
+.gate-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}#gate-no-msg{display:none;margin-top:14px;color:#ff9f8f;font-size:14px}
+/* sign logo */
+.sign{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;background:var(--cream);color:var(--ink);border:3px solid var(--amber);border-radius:10px;padding:5px 12px 6px;box-shadow:0 4px 18px rgba(0,0,0,.5)}
+.sign b{font-family:"Alfa Slab One",serif;font-weight:400;font-size:19px;line-height:1}.sign small{font-size:10px;font-weight:800;letter-spacing:.14em;color:var(--red);margin-top:2px}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+nav.solid{background:rgba(22,15,10,.9);backdrop-filter:blur(12px);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.nav-links{display:flex;gap:24px;align-items:center;font-weight:600;font-size:14px}.nav-links a{text-decoration:none;opacity:.85}.nav-links a:hover{opacity:1}
+@media(max-width:780px){.nav-links a:not(.btn){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 15px "Inter Tight",sans-serif;text-decoration:none;border-radius:999px;padding:13px 22px;min-height:46px;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn:focus-visible{outline:3px solid var(--amber2);outline-offset:3px}
+.btn-main{background:var(--amber);color:var(--ink);box-shadow:0 0 26px rgba(242,163,58,.4)}.btn-main:hover{box-shadow:0 0 36px rgba(242,163,58,.65)}
+.btn-ghost{background:rgba(255,255,255,.07);color:var(--cream);border:1px solid rgba(244,233,216,.25)}
+.btn-sm{padding:9px 16px;min-height:40px;font-size:13px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#0d0805}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.hero .poster{background:radial-gradient(ellipse at 70% 40%,#5a3212,#160f0a 60%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(22,15,10,.92) 0%,rgba(22,15,10,.55) 50%,rgba(22,15,10,.1) 100%),linear-gradient(180deg,transparent 55%,var(--ink))}
+@media(max-width:760px){.hero::after{background:linear-gradient(180deg,rgba(22,15,10,.3),rgba(22,15,10,.85) 45%,var(--ink))}}
+.hero-glow{position:absolute;z-index:1;width:640px;height:640px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(242,163,58,.22),transparent 62%);transform:translate(-50%,-50%);opacity:0;transition:opacity .4s;mix-blend-mode:screen}
+.hero:hover .hero-glow{opacity:1}
+.hero-in{position:relative;z-index:2;padding:130px 22px 64px;width:100%}
+.tag{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;padding:8px 16px 8px 22px;border-radius:4px 999px 999px 4px;position:relative;margin-bottom:24px;transform:rotate(-2deg)}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink);position:absolute;left:8px}
+.hero h1{font-size:clamp(50px,9vw,128px);max-width:11ch;text-wrap:balance}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(36px);filter:blur(8px);animation:wIn .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes wIn{to{opacity:1;transform:none;filter:none}}
+.hero p.lead{font-size:clamp(17px,2vw,20px);color:#e9dcc8;max-width:560px;margin:22px 0 30px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:36px;font-size:14px;color:var(--mute)}.hero-meta strong{display:block;color:var(--cream);font-size:15px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:6px;box-shadow:0 0 10px var(--green)}.dot.closed{background:#ff6b5b;box-shadow:0 0 10px #ff6b5b}
+.cd{display:block;color:var(--amber2);font-weight:700;font-size:13px;margin-top:2px}
+/* marquee */
+.marquee{background:var(--amber);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;transform:rotate(-1deg) scale(1.02);margin:-6px 0 10px}
+.mq{display:inline-flex;gap:38px;animation:mq 32s linear infinite;font-family:"Alfa Slab One",serif;font-size:24px}
+.mq span::after{content:"★";margin-left:38px;color:var(--red);font-size:18px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head h2{font-size:clamp(40px,6vw,76px)}.head p{color:var(--mute);max-width:430px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{position:relative;display:block;border-radius:20px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);background:var(--ink2);text-decoration:none;transform-style:preserve-3d;transition:transform .15s ease-out,border-color .3s}
+.card:hover{border-color:var(--amber)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.card:hover img{transform:scale(1.06)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(14,9,6,.7) 60%,rgba(14,9,6,.97) 92%)}
+.card .glare{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,230,190,.25),transparent 45%);opacity:0;transition:opacity .3s;mix-blend-mode:overlay}.card:hover .glare{opacity:1}
+.card .pt{position:absolute;top:16px;right:-6px;z-index:3;background:var(--red);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;padding:6px 14px 6px 18px;border-radius:999px 0 0 999px;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.card .cap{position:absolute;left:20px;right:20px;bottom:20px;z-index:3}
+.card h3{font-family:"Alfa Slab One",serif;font-weight:400;font-size:28px;line-height:1.05}
+.card p{color:#e2d4bf;font-size:15px;margin-top:8px;line-height:1.45}.card .more{display:inline-block;margin-top:12px;color:var(--amber);font-weight:700;font-size:14px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.card{aspect-ratio:4/3.6}}
+.ai-note{color:var(--mute);font-size:13px;margin-top:14px}
+/* finder */
+.finder{margin-top:44px;background:linear-gradient(135deg,#2a1a0e,#1c120a);border:1px solid var(--line);border-radius:24px;padding:28px}
+.finder h3{font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(28px,3.6vw,42px)}.finder .sub{color:var(--mute);margin:6px 0 20px}
+.steps{display:flex;gap:8px;margin-bottom:18px}.steps i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .3s}.steps i.on{background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.fq{font-weight:700;font-size:19px;margin-bottom:14px}
+.fo{display:flex;flex-wrap:wrap;gap:10px}
+.fo button{font:600 15px "Inter Tight",sans-serif;color:var(--cream);background:rgba(255,255,255,.05);border:1px solid rgba(244,233,216,.2);border-radius:14px;padding:14px 18px;min-height:48px;cursor:pointer;transition:transform .15s,border-color .2s,background .2s}
+.fo button:hover,.fo button:focus-visible{border-color:var(--amber);background:rgba(242,163,58,.12);transform:translateY(-2px);outline:none}
+.fr{display:grid;gap:22px;align-items:center;grid-template-columns:150px 1fr;animation:wIn .6s forwards}
+.fr img{width:150px;height:150px;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
+.fr b{display:block;font-family:"Alfa Slab One",serif;font-weight:400;font-size:30px;color:var(--amber)}.fr p{color:#e2d4bf;margin:8px 0 14px}
+@media(max-width:560px){.fr{grid-template-columns:1fr}.fr img{width:100%;height:170px}}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+/* ask band */
+.band{position:relative;overflow:hidden;background:linear-gradient(120deg,#3a1f0c,#4a2710 55%,#24130a)}
+.band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,205,107,.25),transparent 45%)}
+.band .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.band h2{font-size:clamp(40px,6vw,76px)}.band p{color:#f0dfc6;font-size:18px;margin-top:16px;max-width:520px}
+@media(max-width:860px){.band .wrap{grid-template-columns:1fr}}
+.asker{background:rgba(14,9,6,.6);border:1px solid rgba(244,233,216,.15);border-radius:22px;padding:24px}
+.asker label{display:block;font-weight:700;margin-bottom:10px}
+.asker textarea{width:100%;font:16px "Inter Tight",sans-serif;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--ink);color:var(--cream);resize:vertical;min-height:96px}
+.asker textarea:focus{outline:2px solid var(--amber)}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.picks button{font:600 14px "Inter Tight",sans-serif;color:var(--cream);background:rgba(255,255,255,.07);border:1px solid rgba(244,233,216,.2);border-radius:999px;padding:9px 15px;min-height:40px;cursor:pointer}
+.picks button:hover,.picks button:focus-visible{border-color:var(--amber2);outline:none}
+.asker small{display:block;color:var(--mute);margin-top:12px;font-size:13px}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.wt{position:relative;border-radius:20px;border:1px solid var(--line);background:var(--ink2);padding:28px 24px;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.wt::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 0%,rgba(242,163,58,.22),transparent 70%)}.wt>*{position:relative}
+.wt .big{font-family:"Alfa Slab One",serif;font-size:56px;line-height:1;color:var(--amber);text-shadow:0 0 18px rgba(242,163,58,.5);margin-bottom:auto}
+.wt h3{font-size:20px;margin-top:22px}.wt p{color:var(--mute);font-size:15px;margin-top:6px}
+@media(max-width:1000px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.why{grid-template-columns:1fr}.wt{min-height:180px}}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rev{background:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:26px;position:relative}
+.rev::before{content:"\201C";font-family:"Alfa Slab One",serif;font-size:80px;line-height:.6;color:var(--amber);opacity:.5;display:block;height:34px}
+.rev blockquote{font-size:18px;font-weight:600;line-height:1.4;margin-bottom:14px}.rev cite{color:var(--mute);font-style:normal;font-size:14px}
+@media(max-width:860px){.revs{grid-template-columns:1fr}}
+/* visit */
+#visit{position:relative;overflow:hidden}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:32px}
+.panel h3{font-family:"Alfa Slab One",serif;font-weight:400;font-size:30px;margin-bottom:12px}
+.addr{font-size:22px;font-weight:700}.addr-sub{color:var(--mute);margin-bottom:20px}
+.hours{width:100%;border-collapse:collapse;margin-top:20px}.hours td{padding:10px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;color:var(--mute);white-space:nowrap}
+.hours tr.today td{color:var(--amber2);font-weight:700}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:360px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;filter:invert(.9) hue-rotate(180deg) sepia(.35) saturate(.8)}
+@media(max-width:860px){.visit{grid-template-columns:1fr}.panel{padding:24px}}
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{background:var(--ink2);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+.faq summary{cursor:pointer;padding:18px 0;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px}
+.faq summary::after{content:"+";color:var(--amber);font-size:24px;flex:none}.faq details[open] summary::after{content:"\2212"}
+.faq details p{color:#e2d4bf;padding-bottom:18px}
+footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.notice{max-width:620px}
+.callbar{display:none}
+@media(max-width:780px){.callbar{display:flex;position:fixed;inset:auto 0 0;z-index:60;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(22,15,10,.96);border-top:1px solid var(--line)}.callbar a{flex:1}body{padding-bottom:72px}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:70;background:linear-gradient(90deg,var(--amber),var(--red));box-shadow:0 0 10px var(--amber)}
+#smoke{position:fixed;inset:0;z-index:40;pointer-events:none}
+.mag{transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+@media(prefers-reduced-motion:reduce){.hero video,#smoke,.hero-glow{display:none}.mq{animation:none}.reveal{opacity:1;transform:none}.hero h1 .w{animation:none;opacity:1;transform:none;filter:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
+<div class="gate-card">
+<span class="sign"><b>DISCOUNT</b><small>BEVERAGE &amp; TOBACCO</small></span>
+<h2 id="gt" class="slab">21+ only</h2>
+<p>This site shows tobacco and vape products. You must be 21 or older to come in.</p>
+<div class="gate-btns"><button class="btn btn-main" id="gy">I'm 21 or older</button><button class="btn btn-ghost" id="gn">I'm under 21</button></div>
+<p id="gate-no-msg">Sorry, you have to be 21+ to view this site.</p>
+</div>
+</div>
+<div id="prog"></div><canvas id="smoke" aria-hidden="true"></canvas>
+<nav id="nav"><div class="wrap nav-in">
+<a class="sign" href="#top" aria-label="Discount Beverage and Tobacco home"><b>DISCOUNT</b><small>BEVERAGE &amp; TOBACCO</small></a>
+<div class="nav-links"><a href="#shop">Shop</a><a href="#ask">Check stock</a><a href="#why">Why us</a><a href="#visit">Hours</a><a class="btn btn-main btn-sm" href="tel:+19124890241">Call (912) 489-0241</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="poster"></div>
+<video autoplay muted loop playsinline preload="auto" aria-hidden="true" src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_193421_acb361bd-6306-4e11-a0cc-f25c9e94c87e.mp4"></video>
+<div class="hero-glow" id="hg"></div>
+<div class="wrap hero-in">
+<div class="tag">DISCOUNT PRICES · NORTHSIDE DR E</div>
+<h1 class="slab">Everything <span class="amb">tobacco.</span> Priced right.</h1>
+<p class="lead">Cigarettes, cigars, cigarillos, dip, chew, loose tobacco, vapes, papers and pipes, plus cold drinks, hot coffee and gas. All in one stop on Northside Drive in Statesboro.</p>
+<div class="hero-ctas">
+<a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&destination=Discount+Beverage+%26+Tobacco+1285+Northside+Dr+E+Statesboro+GA+30458">Get directions →</a>
+<a class="btn btn-ghost" href="#shop">See what we carry</a>
+</div>
+<div class="hero-meta">
+<div><strong><span class="dot"></span><span class="st">Open 7 days</span></strong><span class="sh"></span><span class="cd"></span></div>
+<div><strong>1285 Northside Dr E</strong><span>Statesboro, GA 30458</span></div>
+<div><strong>(912) 489-0241</strong><span>Call ahead</span></div>
+</div>
+</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="mq">
+<span>Cigarettes</span><span>Cigars</span><span>Cigarillos</span><span>Dip &amp; Chew</span><span>Loose Tobacco</span><span>Vapes</span><span>Papers</span><span>Pipes</span><span>Cold Drinks</span><span>Coffee</span>
+<span>Cigarettes</span><span>Cigars</span><span>Cigarillos</span><span>Dip &amp; Chew</span><span>Loose Tobacco</span><span>Vapes</span><span>Papers</span><span>Pipes</span><span>Cold Drinks</span><span>Coffee</span>
+</div></div>
+
+<section id="shop"><div class="wrap">
+<div class="head reveal"><h2 class="slab">If it's tobacco,<br><span class="amb">it's here.</span></h2><p>Regulars say it best: just about anything tobacco is on the shelf, and the prices are great. Tap a card to check stock before you drive over.</p></div>
+<div class="grid">
+<a class="card reveal" href="#ask" data-ask="cigars / cigarillos"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_193356_0f121985-0ba4-46ed-b6ce-358fdaf37dff.png" alt="Cigars and cigarillos" loading="lazy"><span class="glare"></span><span class="pt">DISCOUNT</span><div class="cap"><h3>Cigars &amp; Cigarillos</h3><p>Singles, packs and boxes. Everyday smokes and something nicer for the weekend.</p><span class="more">Check stock →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="cigarettes / loose tobacco"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_193357_f260b8b0-8ef5-46cb-a224-6b2679015ca0.png" alt="Loose tobacco and tins" loading="lazy"><span class="glare"></span><span class="pt">DISCOUNT</span><div class="cap"><h3>Cigarettes, Dip &amp; Chew</h3><p>Cigarettes, dip, chewing tobacco, snuff and loose smoking tobacco.</p><span class="more">Check stock →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="vapes"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_193356_89465bf8-e1a5-4751-b214-6200e0ecec1e.png" alt="Disposable vapes" loading="lazy"><span class="glare"></span><span class="pt">DISCOUNT</span><div class="cap"><h3>Vapes</h3><p>Disposables and vape products behind the counter. Ask what flavors are in.</p><span class="more">Check stock →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="papers / pipes / pre-rolls"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_193357_41152046-8f5b-49af-a81c-9814e73382bc.png" alt="Papers, pipes and accessories" loading="lazy"><span class="glare"></span><span class="pt">DISCOUNT</span><div class="cap"><h3>Papers, Pipes &amp; Pre-rolls</h3><p>Papers, wraps, pre-rolls, pipes and the rest of the accessories.</p><span class="more">Check stock →</span></div></a>
+<a class="card reveal" href="#ask" data-ask="cold drinks"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_193356_6262d335-517f-4ef5-81e4-a5217cb2c47b.png" alt="Cold drinks in a cooler" loading="lazy"><span class="glare"></span><span class="pt">COLD</span><div class="cap"><h3>Cold Drinks</h3><p>Grab something cold from the cooler on your way out.</p><span class="more">Check stock →</span></div></a>
+<a class="card reveal" href="#visit"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_193357_e12e25d9-21f9-4de8-b654-4945e762e729.png" alt="Hot coffee at the counter" loading="lazy"><span class="glare"></span><span class="pt">HOT</span><div class="cap"><h3>Gas &amp; Hot Coffee</h3><p>Fill up at the pump and grab a hot coffee for the road.</p><span class="more">Get directions →</span></div></a>
+</div>
+<p class="ai-note">Product photos are illustrations made with AI.</p>
+<div class="finder reveal" id="finder" aria-live="polite">
+<h3>What are you <span class="amb">after?</span></h3>
+<p class="sub">Three taps and we'll text the store for you.</p>
+<div class="steps"><i class="on"></i><i></i><i></i></div>
+<div id="fb"></div>
+</div>
+</div></section>
+
+<section class="band" id="ask"><div class="wrap">
+<div class="reveal"><h2 class="slab">Got it<br><span class="amb">in stock?</span></h2><p>Save the trip. Type what you're looking for and send it to the store by text. They'll tell you if it's on the shelf.</p></div>
+<div class="asker reveal">
+<label for="at">What are you looking for?</label>
+<textarea id="at" maxlength="300" placeholder="Brand, flavor, size…"></textarea>
+<div class="picks" id="pk"></div>
+<div class="row"><a class="btn btn-main" id="as" href="sms:+19124890241">Text the store →</a><a class="btn btn-ghost" href="tel:+19124890241">Or call</a></div>
+<small>Opens your text app with the message ready to send to (912) 489-0241.</small>
+</div>
+</div></section>
+
+<section id="why"><div class="wrap">
+<div class="head reveal"><h2 class="slab">Why stop <span class="amb">here</span></h2></div>
+<div class="why">
+<div class="wt reveal"><div class="big">$</div><h3>Discount prices</h3><p>It's in the name. Regulars call the prices great.</p></div>
+<div class="wt reveal"><div class="big"><span data-count="7">0</span></div><h3>Days a week</h3><p>Open every day, until 10 PM on Friday and Saturday.</p></div>
+<div class="wt reveal"><div class="big">⛽</div><h3>Gas &amp; go</h3><p>Fill up, grab a coffee and your smokes in one stop.</p></div>
+<div class="wt reveal"><div class="big">₿</div><h3>Bitcoin ATM</h3><p>A Byte Federal Bitcoin ATM is right inside.</p></div>
+</div>
+</div></section>
+
+<section id="reviews" style="padding-top:20px"><div class="wrap">
+<div class="head reveal"><h2 class="slab">What regulars<br><span class="amb">say</span></h2><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Discount+Beverage+%26+Tobacco+1285+Northside+Dr+E+Statesboro+GA">Read reviews on Google →</a></div>
+<div class="revs">
+<div class="rev reveal"><blockquote>This store has great prices, friendly staff and great customer service.</blockquote><cite>Google review</cite></div>
+<div class="rev reveal"><blockquote>Anything tobacco is available here… GREAT PRICES!</blockquote><cite>Kelly J. · Google review</cite></div>
+<div class="rev reveal"><blockquote>Customer service is excellent here. Always make you feel appreciated.</blockquote><cite>Google review</cite></div>
+</div>
+</div></section>
+
+<section id="visit" style="padding-top:30px"><div class="wrap">
+<div class="head reveal"><h2 class="slab">Come see us on<br><span class="amb">Northside</span></h2><p>Right on Northside Dr E in Statesboro.</p></div>
+<div class="visit">
+<div class="panel reveal">
+<h3>Discount Beverage &amp; Tobacco</h3>
+<p style="margin-bottom:14px;color:var(--mute)"><strong style="color:var(--cream)"><span class="dot"></span><span class="st">…</span></strong> <span class="cd" style="display:inline"></span></p>
+<div class="addr">1285 Northside Dr E</div><div class="addr-sub">Statesboro, GA 30458</div>
+<div class="row"><a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&destination=Discount+Beverage+%26+Tobacco+1285+Northside+Dr+E+Statesboro+GA+30458">Directions →</a><a class="btn btn-ghost" href="tel:+19124890241">(912) 489-0241</a></div>
+<table class="hours" id="hrs"></table>
+</div>
+<div class="map reveal"><iframe loading="lazy" title="Map to Discount Beverage and Tobacco" src="https://maps.google.com/maps?q=Discount%20Beverage%20%26%20Tobacco%2C%201285%20Northside%20Dr%20E%2C%20Statesboro%2C%20GA%2030458&z=15&output=embed"></iframe></div>
+</div>
+</div></section>
+
+<section id="faq" style="padding-top:30px"><div class="wrap">
+<div class="head reveal"><h2 class="slab">Quick <span class="amb">answers</span></h2></div>
+<div class="faq">
+<details class="reveal"><summary>Where is Discount Beverage &amp; Tobacco?</summary><p>1285 Northside Dr E, Statesboro, GA 30458. Call (912) 489-0241.</p></details>
+<details class="reveal"><summary>What are your hours?</summary><p>Monday to Thursday 10 AM to 9:30 PM, Friday and Saturday 10 AM to 10 PM, and Sunday 12 PM to 8 PM.</p></details>
+<details class="reveal"><summary>What tobacco do you carry?</summary><p>Cigarettes, cigars, cigarillos, loose smoking tobacco, chewing tobacco, dip and snuff, plus vape products, papers, pre-rolls and pipes. Stock changes, so text or call to check for a specific brand.</p></details>
+<details class="reveal"><summary>Do I need to be 21?</summary><p>Yes. You must be 21 or older with a valid ID to buy tobacco or vape products.</p></details>
+<details class="reveal"><summary>Do you sell gas?</summary><p>Yes, there are gas pumps out front.</p></details>
+<details class="reveal"><summary>Is there a Bitcoin ATM?</summary><p>Yes, a Byte Federal Bitcoin ATM is inside the store.</p></details>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div><span class="sign"><b>DISCOUNT</b><small>BEVERAGE &amp; TOBACCO</small></span><p style="margin-top:14px">1285 Northside Dr E, Statesboro, GA 30458 · <a href="tel:+19124890241">(912) 489-0241</a></p></div>
+<div class="notice">You must be 21+ with a valid ID to buy tobacco or vape products. Warning: some products contain nicotine, an addictive chemical. Product photos are AI illustrations.<br><br>© <span id="yr"></span> Discount Beverage &amp; Tobacco · Statesboro, GA</div>
+</div></footer>
+<div class="callbar"><a class="btn btn-main" href="tel:+19124890241">📞 Call</a><a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Discount+Beverage+%26+Tobacco+1285+Northside+Dr+E+Statesboro+GA+30458">Directions</a></div>
+
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(pointer:fine)').matches;
+const PHONE='+19124890241';
+const g=document.getElementById('gate');let ok=false;try{ok=localStorage.getItem('dbt21')==='1'}catch(e){}if(ok)g.classList.add('hide');
+document.getElementById('gy').onclick=()=>{g.classList.add('hide');try{localStorage.setItem('dbt21','1')}catch(e){}};
+document.getElementById('gn').onclick=()=>{document.getElementById('gate-no-msg').style.display='block'};
+document.getElementById('yr').textContent=new Date().getFullYear();
+const nav=document.getElementById('nav'),prog=document.getElementById('prog');
+addEventListener('scroll',()=>{nav.classList.toggle('solid',scrollY>40);const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* headline words */
+const h1=document.querySelector('.hero h1');
+if(h1&&!RM){let i=0;[...h1.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t||/^\s+$/.test(t)){f.append(t);return}const s=document.createElement('span');s.className='w';s.textContent=t;s.style.animationDelay=(.15+i++*.1)+'s';f.append(s)});n.replaceWith(f)}else{n.classList.add('w');n.style.animationDelay=(.15+i++*.1)+'s'}})}
+/* hours */
+const H={0:[12,20],1:[10,21.5],2:[10,21.5],3:[10,21.5],4:[10,21.5],5:[10,22],6:[10,22]};
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const fmt=x=>{const h=Math.floor(x),m=Math.round((x-h)*60),ap=h>=12?'PM':'AM',hh=((h+11)%12)+1;return hh+(m?':'+String(m).padStart(2,'0'):'')+' '+ap};
+const hrs=document.getElementById('hrs');
+hrs.innerHTML=[1,2,3,4,5,6,0].map(d=>'<tr data-d="'+d+'"><td>'+DN[d]+'</td><td>'+fmt(H[d][0])+' – '+fmt(H[d][1])+'</td></tr>').join('');
+const dur=m=>Math.floor(m/60)+'h '+(m%60)+'m';
+function tick(){let n;try{n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}))}catch(e){n=new Date()}
+const d=n.getDay(),t=n.getHours()+n.getMinutes()/60,[o,c]=H[d],open=t>=o&&t<c;let cd;
+if(open)cd='Closes in '+dur(Math.round((c-t)*60));else if(t<o)cd='Opens in '+dur(Math.round((o-t)*60));else{const nd=(d+1)%7;cd='Opens tomorrow at '+fmt(H[nd][0])}
+document.querySelectorAll('.dot').forEach(e=>e.classList.toggle('closed',!open));
+document.querySelectorAll('.st').forEach(e=>e.textContent=open?'Open now':'Closed now');
+document.querySelectorAll('.sh').forEach(e=>e.textContent='Today '+fmt(o)+' – '+fmt(c));
+document.querySelectorAll('.cd').forEach(e=>e.textContent=(e.style.display==='inline'?'· ':'')+cd);
+hrs.querySelectorAll('tr').forEach(r=>r.classList.toggle('today',+r.dataset.d===d))}
+tick();setInterval(tick,30000);
+/* ask */
+const at=document.getElementById('at'),as=document.getElementById('as');
+const sms=m=>'sms:'+PHONE+(/iPhone|iPad|Mac/.test(navigator.userAgent)?'&':'?')+'body='+encodeURIComponent(m);
+const upd=()=>{as.href=sms('Hi! Do you have '+(at.value.trim()||'…')+' in stock?')};at.addEventListener('input',upd);upd();
+const pk=document.getElementById('pk');
+pk.innerHTML=['Cigarillos','Cigarettes','Dip','Loose tobacco','Disposable vape','Papers','Pipe'].map(p=>'<button type="button">'+p+'</button>').join('');
+pk.addEventListener('click',e=>{const b=e.target.closest('button');if(b){at.value=b.textContent;upd();at.focus()}});
+document.querySelectorAll('.card[data-ask]').forEach(c=>c.addEventListener('click',()=>{at.value=c.dataset.ask;upd()}));
+/* finder */
+const FB=document.getElementById('fb'),ST=document.querySelectorAll('.steps i');
+const Q=[{q:"What are you after?",o:[["Cigars","cigar"],["Smokes & dip","smokes"],["A vape","vape"],["Rolling","roll"]]},
+{q:"How much?",o:[["Just one","one"],["A pack","pack"],["Stocking up","box"]]},
+{q:"When are you coming by?",o:[["Right now","now"],["Later today","later"],["This weekend","weekend"]]}];
+const R={cigar:["Cigars & cigarillos",0,"Singles, packs and boxes on the shelf."],smokes:["Cigarettes, dip & chew",3,"Cigarettes, dip, chew, snuff and loose tobacco."],vape:["Vapes",1,"Disposables and vape products behind the counter."],roll:["Papers, pipes & pre-rolls",2,"Papers, wraps, pre-rolls and pipes."]};
+const amt={one:"a single",pack:"a pack",box:"a box or carton"},when={now:"right now",later:"later today",weekend:"this weekend"};
+const imgs=[...document.querySelectorAll('.card img')];const imgFor=i=>[0,2,3,1][i];
+let A=[];
+function draw(){ST.forEach((s,i)=>s.classList.toggle('on',i<=Math.min(A.length,2)));
+if(A.length<3){const q=Q[A.length];FB.innerHTML='<div class="fq">'+q.q+'</div><div class="fo">'+q.o.map(o=>'<button type="button" data-v="'+o[1]+'">'+o[0]+'</button>').join('')+'</div>';return}
+const r=R[A[0]],src=imgs[imgFor(r[1])]?imgs[imgFor(r[1])].src:'';
+FB.innerHTML='<div class="fr"><img src="'+src+'" alt=""><div><b>'+r[0]+'</b><p>'+r[2]+'</p><div class="row"><a class="btn btn-main" id="ft">Text the store →</a><button class="btn btn-ghost" type="button" id="fa">Start over</button></div></div></div>';
+document.getElementById('ft').href=sms('Hi! I\'m coming by '+when[A[2]]+' for '+amt[A[1]]+' of '+r[0].toLowerCase()+'. Do you have what I need in stock?');
+document.getElementById('fa').onclick=()=>{A=[];draw()}}
+FB.addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b){A.push(b.dataset.v);draw()}});draw();
+/* counters */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.count,t0=performance.now();cio.unobserve(el);(function f(t){const k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>RM?el.textContent=el.dataset.count:cio.observe(el));
+/* hero glow + video */
+const hero=document.querySelector('.hero'),hg=document.getElementById('hg'),vid=hero.querySelector('video');
+vid.addEventListener('error',()=>vid.remove());
+if(fine&&!RM)hero.addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();hg.style.left=(e.clientX-r.left)+'px';hg.style.top=(e.clientY-r.top)+'px';vid.style.translate=((e.clientX/r.width-.5)*-16)+'px '+(((e.clientY-r.top)/r.height-.5)*-10)+'px'});
+/* tilt */
+if(fine&&!RM)document.querySelectorAll('.card').forEach(cd=>{cd.addEventListener('mousemove',e=>{const r=cd.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;cd.style.transform='perspective(900px) rotateY('+((x-.5)*10)+'deg) rotateX('+((.5-y)*10)+'deg) translateY(-4px)';cd.style.setProperty('--gx',x*100+'%');cd.style.setProperty('--gy',y*100+'%')});cd.addEventListener('mouseleave',()=>cd.style.transform='')});
+/* magnetic */
+if(fine&&!RM)document.querySelectorAll('.hero-ctas .btn').forEach(b=>{b.classList.add('mag');b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.25)+'px,'+((e.clientY-r.top-r.height/2)*.35)+'px)'});b.addEventListener('mouseleave',()=>b.style.transform='')});
+/* smoke trail */
+const cv=document.getElementById('smoke');
+if(fine&&!RM){const c=cv.getContext('2d');let W,Hh,P=[];const rs=()=>{W=cv.width=innerWidth;Hh=cv.height=innerHeight};rs();addEventListener('resize',rs);let lx=0,ly=0;
+addEventListener('mousemove',e=>{const d=Math.hypot(e.clientX-lx,e.clientY-ly);lx=e.clientX;ly=e.clientY;if(d>2&&P.length<110)P.push({x:e.clientX,y:e.clientY,r:6+Math.random()*8,a:.2,vx:(Math.random()-.5)*.6,vy:-.4-Math.random()*.6})},{passive:true});
+(function loop(){c.clearRect(0,0,W,Hh);for(let i=P.length-1;i>=0;i--){const p=P[i];p.x+=p.vx;p.y+=p.vy;p.r+=.55;p.a-=.004;if(p.a<=0){P.splice(i,1);continue}const gr=c.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);gr.addColorStop(0,'rgba(240,222,196,'+p.a+')');gr.addColorStop(1,'rgba(240,222,196,0)');c.fillStyle=gr;c.beginPath();c.arc(p.x,p.y,p.r,0,7);c.fill()}requestAnimationFrame(loop)})()}
+}
+</script>
+</body>
+</html>
