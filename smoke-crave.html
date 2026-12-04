@@ -241,24 +241,55 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){.vid-layer,#smoke-cv,.hero-glow{display:none}.hero h1 .w{animation:none;opacity:1;transform:none;filter:none}.flicker{animation:none}}
 
 /* ===== locations ===== */
-.locs{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:18px;align-items:start}
+.loc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.loc-card{position:relative;background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:24px;transition:border-color .3s,box-shadow .3s,transform .2s}
+.loc-card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.28)}
+.loc-card.hl{border-color:var(--red);box-shadow:0 0 0 2px var(--red),0 0 40px rgba(255,45,58,.3)}
+.loc-card h3{font-size:clamp(28px,3vw,38px);margin:4px 0 6px}
+.loc-card .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.loc-card details{margin-top:14px}.loc-card summary{cursor:pointer;font-weight:700;color:var(--mute);min-height:40px;display:flex;align-items:center}
+.loc-map{margin-top:18px;min-height:380px}.loc-map iframe{width:100%;height:100%;min-height:380px;border:0}
+@media(max-width:860px){.loc-grid{grid-template-columns:1fr}}
 .loc-list{display:grid;gap:10px}
 .loc-btn{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;text-align:left;width:100%;font:inherit;color:var(--text);background:var(--ink2);border:1px solid var(--line);border-radius:16px;padding:16px 18px;min-height:64px;cursor:pointer;transition:border-color .2s,background .2s,transform .15s}
 .loc-btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}
 .loc-btn[aria-selected="true"]{border-color:var(--red);background:linear-gradient(135deg,rgba(255,45,58,.16),rgba(255,45,58,.04));box-shadow:0 0 24px rgba(255,45,58,.18)}
 .loc-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
 .loc-btn b{display:block;font-size:16px}.loc-btn small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
-.loc-btn .pill{font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap;background:rgba(53,214,108,.14);color:#6ff19c}
-.loc-btn .pill.closed{background:rgba(255,107,107,.14);color:#ff9a9a}
+.loc-card .pill{font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap;background:rgba(53,214,108,.14);color:#6ff19c}
+.loc-card .pill.closed{background:rgba(255,107,107,.14);color:#ff9a9a}
 .ldot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);margin-right:6px;flex:none}.ldot.closed{background:#ff6b6b;box-shadow:0 0 10px #ff6b6b}
 .loc-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
-.loc-panel h3{margin-bottom:6px;font-size:clamp(26px,3vw,36px)}.loc-panel .stl{display:flex;align-items:center;font-weight:700;margin-bottom:14px}.loc-panel .stl small{color:var(--yellow);font-weight:700;margin-left:8px}
-.loc-panel .rt{color:var(--yellow);font-size:14px;margin:-4px 0 14px}
+.loc-panel h3{margin-bottom:6px;font-size:clamp(26px,3vw,36px)}.loc-card .stl{display:flex;align-items:center;font-weight:700;margin-bottom:14px}.loc-card .stl small{color:var(--yellow);font-weight:700;margin-left:8px}
+.loc-card .rt{color:var(--yellow);font-size:14px;margin:-4px 0 14px}
 .loc-map{min-height:420px}.loc-map iframe{width:100%;height:100%;min-height:420px;border:0}
-@media(max-width:1200px){.loc-main{grid-template-columns:1fr}.loc-map,.loc-map iframe{min-height:320px}}
+@media(max-width:1440px){.loc-main{grid-template-columns:1fr}.loc-map,.loc-map iframe{min-height:320px}}
 @media(max-width:860px){.locs{grid-template-columns:1fr}}
 .foot-locs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px;margin-top:14px}
 @media(max-width:560px){.foot-locs{grid-template-columns:1fr}}
+
+/* ===== personal layer ===== */
+.pick{background:linear-gradient(135deg,rgba(255,45,58,.14),rgba(255,122,46,.06));border:1px solid rgba(255,45,58,.35);border-radius:22px;padding:22px 24px;margin-bottom:22px}
+.pick-h{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:12px}.pick-h b{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:28px;letter-spacing:.01em}.pick-h span{color:var(--mute)}
+.pq{font-weight:700;margin-bottom:10px}.po{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.po button{font:600 15px inherit;font-family:inherit;color:var(--text);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 16px;min-height:46px;cursor:pointer;transition:transform .15s,border-color .2s}
+.po button:hover,.po button:focus-visible{border-color:var(--red);transform:translateY(-2px);outline:none}
+.loc-card .vibe{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);background:var(--yellow);padding:5px 10px;border-radius:6px;transform:rotate(-2deg);margin-bottom:12px}
+.lq{border-left:3px solid var(--red);padding:4px 0 4px 14px;margin:0 0 12px;font-weight:600;color:#ece6e3;line-height:1.45}.lq cite{display:block;font-style:normal;font-weight:500;color:var(--mute);font-size:13px;margin-top:6px}
+.crewline{margin:0 0 14px;color:var(--mute)}.crewline b{color:var(--text)}
+.crew{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.crew-c{position:relative;background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;grid-template-columns:auto 1fr;gap:14px 16px;align-items:center;overflow:hidden;transition:transform .25s,border-color .25s}
+.crew-c:hover{transform:translateY(-4px) rotate(-.5deg);border-color:var(--c)}
+.crew-c .av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-family:Anton,sans-serif;font-size:30px;color:var(--ink);background:var(--c);box-shadow:0 0 24px color-mix(in srgb,var(--c) 50%,transparent)}
+.crew-c.rainbow .av{background:conic-gradient(#ff2d3a,#ff7a2e,#ffd54a,#7ee04a,#3fb6ff,#9b6bff,#ff2d3a);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6);animation:spinr 8s linear infinite}
+@keyframes spinr{to{filter:hue-rotate(360deg)}}
+.crew-c b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:30px;text-transform:uppercase;line-height:1}.crew-c span{color:var(--mute);font-size:14px}
+.crew-c blockquote{grid-column:1/-1;font-size:17px;font-weight:600;line-height:1.4;color:#ece6e3}
+.shoutout{margin-top:22px;padding:22px 26px;border-radius:22px;background:linear-gradient(90deg,#ff2d3a,#ff7a2e,#ffd54a,#7ee04a,#3fb6ff,#9b6bff);color:#111;font-weight:800;font-size:clamp(18px,2.2vw,24px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline}
+.shoutout cite{font-style:normal;font-weight:600;font-size:14px;opacity:.75}
+.revs{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.crew{grid-template-columns:1fr}.revs{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.crew-c.rainbow .av{animation:none}}
 </style>
 </head>
 <body>
@@ -281,7 +312,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <div class="nav-links">
 <a href="#shop">Shop</a>
 <a href="#inside">Inside</a>
-<a href="#reviews">Reviews</a>
+<a href="#reviews">Reviews</a> <a href="#crew">Crew</a>
 <a href="#visit">Locations</a>
 <a class="btn btn-main btn-sm" href="tel:+19122439323">Call (912) 243-9323</a>
 </div>
@@ -291,7 +322,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <img class="hero-img" data-img="clouds" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="The smoke-cloud ceiling over the vape wall at Smoke Crave in Statesboro, GA" fetchpriority="high" decoding="async">
 <video class="vid-layer" autoplay muted loop playsinline preload="auto" aria-hidden="true" src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_190918_9c0948ab-b432-4ba0-8fc2-ceea4dc686bc.mp4"></video><div class="hero-glow" id="hglow"></div><div class="puff p1"></div><div class="puff p2"></div><div class="puff p3"></div>
 <div class="wrap hero-in">
-<div class="chip"><span class="stars">★★★★★</span> 4.9 on Google · 424 reviews</div>
+<div class="chip"><span class="stars">★★★★★</span> 4.9 on Google · 4 shops in the Boro</div>
 <h1 class="display">Statesboro's <span class="neon-r flicker">smoke</span> &amp; <span class="smoke-t">vape</span> shop.</h1>
 <p class="lead">Smoke Crave has 4 shops around Statesboro, from Lanier Drive by Georgia Southern to South Main, Chandler Road and Northside Drive. Walk in and you'll find walls of vapes, glass, kratom, CBD, papers, trays and a crew that knows its stuff. Open every day.</p>
 <div class="hero-ctas">
@@ -392,17 +423,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <div class="revs">
 <div class="rev reveal"><div class="stars">★★★★★</div><blockquote>"Tbh best smoke shop i been in, very respectful crew who works here always get you right"</blockquote><cite>Michael I. · Google review</cite></div>
 <div class="rev reveal"><div class="stars">★★★★★</div><blockquote>"Great service! Love the smiling faces every time I come get a great product!"</blockquote><cite>George M. · Google review</cite></div>
-<div class="rev reveal"><div class="stars">★★★★★</div><blockquote>"This place is very great, very respectful, and also fast and easy."</blockquote><cite>Ryan M. · Google review</cite></div>
+<div class="rev reveal"><div class="stars">★★★★★</div><blockquote>"This place is very great, very respectful, and also fast and easy."</blockquote><cite>Ryan M. · Google review</cite></div><div class="rev reveal"><div class="stars">★★★★★</div><blockquote>"Smoke Crave was surprisingly clean, professional, and smelled pleasant. I will be returning."</blockquote><cite>Google review · Northside</cite></div><div class="rev reveal"><div class="stars">★★★★★</div><blockquote>"Great shop! Friendly staff are very knowledgeable… Best prices on the Blue Mile!"</blockquote><cite>Google review · South Main</cite></div><div class="rev reveal"><div class="stars">★★★★★</div><blockquote>"All the workers are amazing"</blockquote><cite>Google review · Chandler Rd</cite></div>
 </div>
 <div style="margin-top:22px" class="reveal"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Smoke+Crave+200+Lanier+Dr+Statesboro+GA">Read all reviews on Google →</a></div>
 </div>
 </section>
+<section id="crew" style="padding-top:40px"><div class="wrap">
+<div class="sec-head reveal"><h2 class="display">Ask for them<br><span class="neon-r">by name</span></h2><p>The faces Statesboro keeps writing about. Real words from real Google reviews.</p></div>
+<div class="crew">
+<div class="crew-c reveal" style="--c:#ff2d3a"><div class="av" aria-hidden="true">E</div><div><b>Emily</b><span>Lanier Dr</span></div><blockquote>“This place is awesome. emily was such a great help! will be returning.”</blockquote></div>
+<div class="crew-c reveal" style="--c:#ffd54a"><div class="av" aria-hidden="true">S</div><div><b>Sam</b><span>Lanier Dr</span></div><blockquote>“Emily and Sam did really well and made it super easy.”</blockquote></div>
+<div class="crew-c reveal rainbow" style="--c:#ff7a2e"><div class="av" aria-hidden="true">M</div><div><b>Megz</b><span>South Main St · the one with the 🌈 hair</span></div><blockquote>“Megs is so wonderful I refuse to shop anywhere else.”</blockquote></div>
+</div>
+<div class="shoutout reveal"><span>“The young lady with the rainbow hair is my hero! She's the best!”</span><cite>Google review, South Main</cite></div>
+</div></section>
+
 <section id="why" style="padding-top:20px">
 <div class="wrap">
 <div class="why">
-<div class="why-t reveal" style="--c:#ff2d3a"><div class="big"><span data-count="12">0</span>AM</div><h3>Open late, every day</h3><p>Here until midnight, 7 days a week.</p></div>
+<div class="why-t reveal" style="--c:#ff2d3a"><div class="big"><span data-count="12">0</span>AM</div><h3>Open late, every day</h3><p>Lanier and Chandler stay open till midnight. Chandler goes till 1 AM on weekends.</p></div>
 <div class="why-t reveal" style="--c:#ffd54a"><div class="big"><span data-count="4.9" data-dec="1">0</span>★</div><h3>Top-rated in town</h3><p>One of the highest-rated smoke shops in Statesboro.</p></div>
-<div class="why-t reveal" style="--c:#e9e4e1"><div class="big">GSU</div><h3>Minutes from campus</h3><p>Right on Lanier Dr, close to Georgia Southern.</p></div>
+<div class="why-t reveal" style="--c:#e9e4e1"><div class="big">GSU</div><h3>Minutes from campus</h3><p>Lanier Dr is right by Georgia Southern, and South Main sits on the Blue Mile.</p></div>
 <div class="why-t reveal" style="--c:#ff7a2e"><div class="big">Ask</div><h3>We'll try to get it</h3><p>Don't see it? Text us and we'll try to order it.</p></div>
 </div>
 </div>
@@ -410,14 +451,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <section id="visit" style="padding-top:20px">
 <video class="vid-layer" autoplay muted loop playsinline preload="none" aria-hidden="true" data-src="https://d8j0ntlcm91z4.cloudfront.net/user_3MIKEUwbAiGVyd1GzNXjHWaq8FL/hf_20261203_190919_d836a230-143c-427f-860a-4b1c5327c908.mp4"></video>
 <div class="wrap">
-<div class="sec-head reveal"><h2 class="display">4 spots<br>in the <span class="neon-r">Boro</span></h2><p>Pick a location for hours, directions and the phone number. Green means open right now.</p></div>
-<div class="locs">
-<div class="loc-list reveal" role="tablist" aria-label="Smoke Crave locations" id="loc-list"></div>
-<div class="loc-main reveal">
-<div class="panel loc-panel" id="loc-panel" role="tabpanel" aria-live="polite"></div>
-<div class="panel loc-map" style="padding:0;overflow:hidden"><div class="map" style="border:0;border-radius:0;height:100%"><iframe id="loc-map" loading="lazy" title="Map to Smoke Crave" src="https://maps.google.com/maps?q=Smoke%20Crave%2C%20200%20Lanier%20Dr%20Unit%204%2C%20Statesboro%2C%20GA%2030458&z=15&output=embed"></iframe></div></div>
+<div class="sec-head reveal"><h2 class="display">4 spots<br>in the <span class="neon-r">Boro</span></h2><p>Four shops around Statesboro, open every day. Green means open right now.</p></div>
+<div class="pick reveal" id="pick" aria-live="polite">
+<div class="pick-h"><b>Which one is yours?</b><span>Two taps and we'll point you to your shop.</span></div>
+<div id="pick-body"></div>
 </div>
-</div>
+<div class="loc-grid" id="loc-list"></div>
+<div class="panel loc-map reveal" style="padding:0;overflow:hidden"><div class="map" style="border:0;border-radius:0;height:100%"><iframe id="loc-map" loading="lazy" title="Map of all Smoke Crave locations in Statesboro" src="https://maps.google.com/maps?q=Smoke%20Crave%20Statesboro%20GA&z=13&output=embed"></iframe></div></div>
 <p class="area reveal"><strong>Close to you:</strong> Georgia Southern, downtown Statesboro, Brooklet, Portal, Register and all of Bulloch County.</p>
 <div class="store-img reveal"><img data-img="front" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Smoke Crave storefront on Lanier Dr in Statesboro, GA" loading="lazy" decoding="async"></div>
 </div>
@@ -546,10 +586,10 @@ F.addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b){
 <script>
 {
 const L=[
- {id:'lanier',name:'Lanier Dr',tag:'By Georgia Southern',addr:'200 Lanier Dr, Unit 4',tel:'+19122439323',tels:'(912) 243-9323',rt:'4.9★ · 424 Google reviews',h:{0:[10,24],1:[9,24],2:[9,24],3:[9,24],4:[9,24],5:[9,24],6:[9,24]}},
- {id:'main',name:'South Main St',tag:'On the Blue Mile',addr:'449 S Main St',tel:'+19122599550',tels:'(912) 259-9550',rt:'4.7★ · 27 Google reviews',h:{0:[11,22],1:[10,22],2:[10,22],3:[10,22],4:[10,22],5:[10,22],6:[10,22]}},
- {id:'chandler',name:'Chandler Rd',tag:'Open till 1 AM Fri & Sat',addr:'1803 Chandler Rd',tel:'+19122254985',tels:'(912) 225-4985',rt:'5.0★ · 5 Google reviews',h:{0:[10,24],1:[9,24],2:[9,24],3:[9,24],4:[9,24],5:[9,25],6:[9,25]}},
- {id:'northside',name:'Northside Dr E',tag:'North side of town',addr:'1825 Northside Dr E',tel:'+19122122188',tels:'(912) 212-2188',rt:'4.9★ · 67 Google reviews',h:{0:[10,21],1:[9,21],2:[9,21],3:[9,21],4:[9,21],5:[9,21],6:[9,21]}}
+ {id:'lanier',vibe:'The cloud ceiling',q:'Tbh best smoke shop i been in, very respectful crew who works here always get you right',qa:'Michael I.',crew:'Emily & Sam',name:'Lanier Dr',tag:'By Georgia Southern',addr:'200 Lanier Dr, Unit 4',tel:'+19122439323',tels:'(912) 243-9323',rt:'4.9★ · 424 Google reviews',h:{0:[10,24],1:[9,24],2:[9,24],3:[9,24],4:[9,24],5:[9,24],6:[9,24]}},
+ {id:'main',vibe:'Best prices on the Blue Mile',q:'This is the best location I have been to in Statesboro. They have a huge selection and great prices.',qa:'Google review',crew:'Megz',name:'South Main St',tag:'On the Blue Mile',addr:'449 S Main St',tel:'+19122599550',tels:'(912) 259-9550',rt:'4.7★ · 27 Google reviews',h:{0:[11,22],1:[10,22],2:[10,22],3:[10,22],4:[10,22],5:[10,22],6:[10,22]}},
+ {id:'chandler',vibe:'A good lil spot in the cut',q:'good lil spot in the cut',qa:'Google review',crew:'',name:'Chandler Rd',tag:'Open till 1 AM Fri & Sat',addr:'1803 Chandler Rd',tel:'+19122254985',tels:'(912) 225-4985',rt:'5.0★ · 5 Google reviews',h:{0:[10,24],1:[9,24],2:[9,24],3:[9,24],4:[9,24],5:[9,25],6:[9,25]}},
+ {id:'northside',vibe:'In and out in 5 minutes',q:'If there\'s a line it\'s always quick. I\'m in and out within 5 minutes everytime.',qa:'Google review',crew:'',name:'Northside Dr E',tag:'North side of town',addr:'1825 Northside Dr E',tel:'+19122122188',tels:'(912) 212-2188',rt:'4.9★ · 67 Google reviews',h:{0:[10,21],1:[9,21],2:[9,21],3:[9,21],4:[9,21],5:[9,21],6:[9,21]}}
 ];
 const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const fmt=x=>{x=x%24;const h=Math.floor(x),m=Math.round((x-h)*60),ap=h>=12?'PM':'AM',hh=((h+11)%12)+1;return hh+(m?':'+String(m).padStart(2,'0'):'')+' '+ap};
@@ -560,22 +600,32 @@ function status(l){const n=now(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,p
  const[o,c]=l.h[d];if(t>=o&&t<c)return{open:true,sub:'Closes in '+dur(Math.round((c-t)*60))};
  if(t<o)return{open:false,sub:'Opens in '+dur(Math.round((o-t)*60))};
  return{open:false,sub:'Opens tomorrow at '+fmt(l.h[(d+1)%7][0])}}
-const list=document.getElementById('loc-list'),panel=document.getElementById('loc-panel'),map=document.getElementById('loc-map');
-let cur=0;
+const list=document.getElementById('loc-list');
+let cur=-1;
 function q(l){return encodeURIComponent('Smoke Crave, '+l.addr+', Statesboro, GA 30458')}
-function drawList(){list.innerHTML=L.map((l,i)=>{const s=status(l);return '<button type="button" class="loc-btn" role="tab" id="lt-'+l.id+'" aria-selected="'+(i===cur)+'" data-i="'+i+'"><span class="ldot'+(s.open?'':' closed')+'"></span><span><b>'+l.name+'</b><small>'+l.addr+'</small></span><span class="pill'+(s.open?'':' closed')+'">'+(s.open?'Open':'Closed')+'</span></button>'}).join('')}
-function drawPanel(){const l=L[cur],s=status(l),d=now().getDay();
- panel.innerHTML='<h3>Smoke Crave · '+l.name+'</h3><p class="rt">'+l.rt+'</p><p class="stl"><span class="ldot'+(s.open?'':' closed')+'"></span>'+(s.open?'Open now':'Closed now')+'<small>'+s.sub+'</small></p>'+
+function drawList(){const d=now().getDay();list.innerHTML=L.map((l,i)=>{const s=status(l),th=l.h[d];
+ return '<article class="loc-card reveal in'+(i===cur?' hl':'')+'" id="loc-'+l.id+'">'+
+ '<div class="top"><span class="vibe">'+l.vibe+'</span><span class="pill'+(s.open?'':' closed')+'">'+(s.open?'Open now':'Closed')+'</span></div>'+
+ '<h3>'+l.name+'</h3><p class="rt">'+l.rt+'</p>'+
+ '<p class="stl"><span class="ldot'+(s.open?'':' closed')+'"></span>Today '+fmt(th[0])+' – '+fmt(th[1])+'<small>'+s.sub+'</small></p>'+
  '<div class="addr">'+l.addr+'</div><div class="addr-sub">Statesboro, GA 30458 · '+l.tag+'</div>'+
+ '<blockquote class="lq">“'+l.q+'”<cite>'+l.qa+'</cite></blockquote>'+(l.crew?'<p class="crewline">Ask for <b>'+l.crew+'</b></p>':'')+
  '<div class="contact-row"><a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&destination='+q(l)+'">Directions →</a><a class="btn btn-ghost" href="tel:'+l.tel+'">'+l.tels+'</a></div>'+
- '<table class="hours">'+[1,2,3,4,5,6,0].map(k=>'<tr'+(k===d?' class="today"':'')+'><td>'+DN[k]+'</td><td>'+fmt(l.h[k][0])+' – '+fmt(l.h[k][1])+'</td></tr>').join('')+'</table>';
- const src='https://maps.google.com/maps?q='+q(l)+'&z=15&output=embed';if(map.getAttribute('src')!==src)map.setAttribute('src',src);
- panel.setAttribute('aria-labelledby','lt-'+l.id)}
+ '<details><summary>Full hours</summary><table class="hours">'+[1,2,3,4,5,6,0].map(k=>'<tr'+(k===d?' class="today"':'')+'><td>'+DN[k]+'</td><td>'+fmt(l.h[k][0])+' – '+fmt(l.h[k][1])+'</td></tr>').join('')+'</table></details>'+
+ '</article>'}).join('')}
+function drawPanel(){}
 function heroLine(){const open=L.filter(l=>status(l).open).length,dot=document.getElementById('hero-dot'),t=document.getElementById('hero-open'),sub=document.getElementById('hero-open-sub');
  if(dot)dot.classList.toggle('closed',!open);if(t)t.textContent=open?open+' of 4 open now':'All 4 closed now';if(sub)sub.textContent=open?'Smoke Crave across Statesboro':'Opens again in the morning'}
-list.addEventListener('click',e=>{const b=e.target.closest('.loc-btn');if(!b)return;cur=+b.dataset.i;drawList();drawPanel()});
-list.addEventListener('keydown',e=>{if(!/Arrow(Up|Down|Left|Right)/.test(e.key))return;e.preventDefault();cur=(cur+(/Down|Right/.test(e.key)?1:3))%4;drawList();drawPanel();list.querySelectorAll('.loc-btn')[cur].focus()});
-function all(){drawList();drawPanel();heroLine()}all();setInterval(all,30000);
+
+/* which shop is yours */
+const PB=document.getElementById('pick-body');let PA=[];
+const PQ=[{q:'Where are you coming from?',o:[['Campus / GSU','campus'],['Downtown','down'],['North side','north'],['Doesn\'t matter','any']]},{q:'When do you usually shop?',o:[['Daytime','day'],['Late night','late'],['Friday or Saturday after 12','after']]}];
+function pickDraw(){if(PA.length<2){const q=PQ[PA.length];PB.innerHTML='<p class="pq">'+q.q+'</p><div class="po">'+q.o.map(o=>'<button type="button" data-v="'+o[1]+'">'+o[0]+'</button>').join('')+'</div>';return}
+ let id='lanier';const[w,t]=PA;if(t==='after')id='chandler';else if(w==='down')id=t==='late'?'lanier':'main';else if(w==='north')id=t==='late'?'chandler':'northside';else if(w==='any')id=t==='late'?'chandler':'lanier';
+ cur=L.findIndex(l=>l.id===id);drawList();const l=L[cur],s=status(l);setTimeout(()=>document.getElementById('loc-'+l.id).scrollIntoView({behavior:'smooth',block:'center'}),400);
+ PB.innerHTML='<p class="pq">Your shop: <b>Smoke Crave '+l.name+'</b> · '+l.vibe+(s.open?' · <span style="color:#6ff19c">open now</span>':'')+'</p><div class="po"><a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&destination='+q(l)+'">Take me there →</a><button type="button" data-r="1">Try again</button></div>'}
+PB.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.r){PA=[];pickDraw();return}PA.push(b.dataset.v);pickDraw()});pickDraw();
+function all(){const op=[...list.querySelectorAll('details')].map(x=>x.open);drawList();list.querySelectorAll('details').forEach((x,i)=>x.open=!!op[i]);heroLine()}all();setInterval(all,30000);
 }
 </script>
 </body>
