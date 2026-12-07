@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mike Moore's Plumbing & Septic | Plumbing & Septic in Cartersville, GA</title>
+<meta name="description" content="Plumbing repair, drain cleaning, water heaters, and septic services in Cartersville, GA. Call (404) 414-7156.">
+<style>
+:root{
+  --accent:#1d4ed8;
+  --accent-dark:#1e40af;
+  --accent-tint:#eff4ff;
+  --text:#111827;
+  --muted:#4b5563;
+  --border:#e5e7eb;
+  --bg-soft:#f7f7f8;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:19px;
+  line-height:1.6;
+  color:var(--text);
+  background:var(--white);
+  padding-bottom:84px;
+}
+a{color:var(--accent)}
+h1,h2,h3{letter-spacing:-.01em;margin:0 0 .5em;line-height:1.2}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.5vw,32px);font-weight:700}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+@media(min-width:900px){section{padding:88px 0}}
+.bg-soft{background:var(--bg-soft)}
+.skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:12px 18px;z-index:300}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:56px;padding:12px 26px;border-radius:10px;
+  font:inherit;font-size:18px;font-weight:700;text-decoration:none;
+  border:1px solid transparent;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-outline{background:transparent;color:var(--accent);border-color:var(--accent)}
+.btn-outline:hover{background:var(--accent-tint)}
+.btn-block{width:100%}
+.icon-svg{width:24px;height:24px;stroke:var(--accent);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+
+/* Header */
+header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--border)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1080px;margin:0 auto;padding:12px 20px}
+.brand{font-weight:800;font-size:18px;color:var(--text);text-decoration:none;line-height:1.25}
+.nav{display:none;gap:28px}
+.nav a{color:var(--text);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.nav a:hover{color:var(--accent)}
+@media(min-width:800px){.nav{display:flex}}
+.header-call{min-height:48px;padding:10px 20px;font-size:17px}
+
+/* Hero */
+.hero{padding:64px 0 72px}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:620px;margin-bottom:32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+
+/* Services */
+.section-head{margin-bottom:40px;max-width:640px}
+.section-head p{color:var(--muted)}
+.grid{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:28px;transition:box-shadow .2s}
+.card:hover{box-shadow:0 6px 18px rgba(17,24,39,.06)}
+.icon-box{width:44px;height:44px;border-radius:12px;background:var(--accent-tint);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.card p{color:var(--muted);margin:0;font-size:18px}
+
+/* Steps */
+.steps{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{padding:8px 0}
+.step-num{width:36px;height:36px;border-radius:50%;border:2px solid var(--text);display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:14px}
+.step p{color:var(--muted);margin:0}
+
+/* Contact */
+.contact-grid{display:grid;gap:48px;grid-template-columns:1fr}
+@media(min-width:900px){.contact-grid{grid-template-columns:1fr 1fr;align-items:start}}
+.big-phone{font-size:clamp(28px,4vw,40px);font-weight:800;color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;min-height:48px;margin:8px 0 16px}
+.muted{color:var(--muted)}
+form .field{margin-bottom:18px}
+label{display:block;font-weight:600;margin-bottom:6px}
+input,select,textarea{
+  width:100%;font:inherit;font-size:18px;padding:13px 14px;
+  border:1px solid #9ca3af;border-radius:10px;background:#fff;color:var(--text);
+  min-height:52px;
+}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:3px solid var(--accent-tint)}
+.error{color:#b42318;font-size:16px;margin-top:6px;display:none}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#b42318}
+.field.invalid .error{display:block}
+.form-msg{padding:16px;border-radius:10px;margin-top:16px;font-size:18px;display:none}
+.form-msg.ok{display:block;background:#ecfdf3;color:#067647;border:1px solid #abefc6}
+.form-msg.err{display:block;background:#fef3f2;color:#b42318;border:1px solid #fecdca}
+.hp-trap{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+
+/* Footer */
+footer{border-top:1px solid var(--border);padding:28px 0}
+footer .row{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;font-size:17px;color:var(--muted)}
+footer a{color:var(--text);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+
+/* Mobile call bar */
+.call-bar{position:fixed;left:0;right:0;bottom:0;z-index:150;background:#fff;border-top:1px solid var(--border);padding:10px 12px}
+.call-bar .btn{width:100%;min-height:56px}
+@media(min-width:800px){.call-bar{display:none}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div role="note" style="background:#111827;color:#ffffff;font:600 16px/1.4 system-ui,Segoe UI,Roboto,sans-serif;padding:6px 16px;text-align:center;position:relative;z-index:1000">Free website preview made for Mike Moore's Plumbing &amp; Septic by Zorlo &middot; Not the official site yet &middot; <a href="https://sites.zorlo.us/get-started.html" style="color:#fbbf24;display:inline-block;padding:12px 4px">Get your own</a></div>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header>
+  <div class="header-inner">
+    <a class="brand" href="#top">Mike Moore's Plumbing &amp; Septic<br><span style="font-weight:500;color:var(--muted);font-size:15px">Cartersville, GA</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary header-call" href="tel:+14044147156" aria-label="Call Mike Moore's Plumbing and Septic at (404) 414-7156">Call (404) 414-7156</a>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Plumbing &amp; Septic Service in Cartersville, GA</h1>
+      <p class="lead">Leaks, clogs, water heaters and septic problems handled by a local team. Call and talk to a real person.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+14044147156">Call Now</a>
+        <a class="btn btn-outline" href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="bg-soft">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Services</h2>
+        <p>Plumbing and septic help for your home or business.</p>
+      </div>
+      <div class="grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="container">
+      <div class="section-head">
+        <h2>How it works</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h3>Call or send the form</h3><p>Tell us what is going on.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>We talk about what you need</h3><p>We explain the options in plain language.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>We get the job done</h3><p>We do the work and make sure it is right.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="bg-soft">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contact us</h2>
+        <p class="muted">The fastest way to reach us is by phone.</p>
+        <a class="big-phone" href="tel:+14044147156">(404) 414-7156</a>
+        <p class="muted">Serving Cartersville and nearby.</p>
+      </div>
+      <div>
+        <form id="quote-form" novalidate>
+          <div class="hp-trap" aria-hidden="true">
+            <label>Website <input type="text" name="website_hp" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="field" data-field="name">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <div class="error">Please enter your name.</div>
+          </div>
+          <div class="field" data-field="phone">
+            <label for="f-phone">Phone number</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+            <div class="error">Please enter a phone number.</div>
+          </div>
+          <div class="field" data-field="service">
+            <label for="f-service">What do you need help with?</label>
+            <select id="f-service" name="service" required>
+              <option value="">Choose one</option>
+              <option>Leak repair</option>
+              <option>Drain cleaning</option>
+              <option>Water heater</option>
+              <option>Toilet or fixture</option>
+              <option>Septic pumping or repair</option>
+              <option>Sewer line</option>
+              <option>Other / not sure</option>
+            </select>
+            <div class="error">Please choose a service.</div>
+          </div>
+          <div class="field">
+            <label for="f-message">Message (optional)</label>
+            <textarea id="f-message" name="message"></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Request a Free Quote</button>
+          <p class="muted" style="font-size:16px;margin-top:12px">For flooding or sewage backups, please call instead.</p>
+          <div class="form-msg" id="form-msg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container row">
+    <span><strong style="color:var(--text)">Mike Moore's Plumbing &amp; Septic</strong> · Cartersville, GA</span>
+    <a href="tel:+14044147156">(404) 414-7156</a>
+  </div>
+</footer>
+
+<div class="call-bar">
+  <a class="btn btn-primary" href="tel:+14044147156">Call (404) 414-7156</a>
+</div>
+
+<script>
+(function(){
+  var ICONS = {
+    leak:'<path d="M12 2.5s-6 6.5-6 11a6 6 0 0 0 12 0c0-4.5-6-11-6-11z"/>',
+    drain:'<path d="M4 6h16M6 6v4a6 6 0 0 0 12 0V6M12 16v5"/>',
+    heater:'<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 8h4M10 12h4"/>',
+    toilet:'<path d="M7 3h10v6H7zM6 11h12v3a6 6 0 0 1-12 0z"/>',
+    septic:'<rect x="3" y="9" width="18" height="11" rx="2"/><path d="M3 13h18M9 9V5h6v4"/>',
+    sewer:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>'
+  };
+  var SERVICES = [
+    {icon:'leak', title:'Leak repair', text:'Dripping pipes, leaking faucets and hidden leaks found and fixed.'},
+    {icon:'drain', title:'Drain cleaning', text:'Clogged sinks, tubs, showers and slow drains cleared.'},
+    {icon:'heater', title:'Water heaters', text:'Repair and replacement for tank water heaters.'},
+    {icon:'toilet', title:'Toilets and fixtures', text:'Toilet repair and installation, faucets and shower fixtures.'},
+    {icon:'septic', title:'Septic pumping', text:'Routine pumping to keep your septic system working well.'},
+    {icon:'sewer', title:'Sewer line service', text:'Line clearing, backups and repairs.'}
+  ];
+
+  var grid = document.getElementById('services-grid');
+  SERVICES.forEach(function(s){
+    var card = document.createElement('article');
+    card.className = 'card';
+    card.innerHTML = '<div class="icon-box"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">'+ICONS[s.icon]+'</svg></div><h3>'+s.title+'</h3><p>'+s.text+'</p>';
+    grid.appendChild(card);
+  });
+
+  var form = document.getElementById('quote-form');
+  var msg = document.getElementById('form-msg');
+
+  function validate(){
+    var ok = true;
+    form.querySelectorAll('[data-field]').forEach(function(wrap){
+      var input = wrap.querySelector('input,select');
+      var valid = input.value.trim() !== '';
+      if(input.type === 'tel' && valid){
+        valid = input.value.replace(/\D/g,'').length >= 10;
+      }
+      wrap.classList.toggle('invalid', !valid);
+      if(!valid && ok){ input.focus(); }
+      if(!valid) ok = false;
+    });
+    return ok;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    msg.className = 'form-msg';
+    msg.textContent = '';
+    if(!validate()) return;
+
+    var data = new URLSearchParams(new FormData(form));
+    data.set('business', "Mike Moore's Plumbing & Septic");
+    data.set('page', location.href);
+
+    try{
+      var saved = JSON.parse(localStorage.getItem('leads') || '[]');
+      if(!Array.isArray(saved)) saved = [];
+      saved.push({date:new Date().toString(), name:data.get('name'), phone:data.get('phone'), service:data.get('service')});
+      localStorage.setItem('leads', JSON.stringify(saved));
+    }catch(err){}
+
+    fetch('https://venox.app.n8n.cloud/webhook/site-lead', {method:'POST', mode:'no-cors', body:data})
+      .then(function(){
+        msg.className = 'form-msg ok';
+        msg.textContent = "Thank you! We'll call you back soon.";
+        form.reset();
+      })
+      .catch(function(){
+        msg.className = 'form-msg err';
+        msg.textContent = 'Sorry, your message did not go through. Please call (404) 414-7156 instead.';
+      });
+  });
+
+  form.querySelectorAll('input,select').forEach(function(el){
+    el.addEventListener('input', function(){
+      var wrap = el.closest('[data-field]');
+      if(wrap && el.value.trim() !== '') wrap.classList.remove('invalid');
+    });
+  });
+})();
+</script>
+</body>
+</html>
