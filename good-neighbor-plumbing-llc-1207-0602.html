@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Good Neighbor Plumbing LLC | Plumber in Cartersville, GA</title>
+<meta name="description" content="Good Neighbor Plumbing LLC provides drain cleaning, leak repair, water heaters and more in Cartersville, GA. Call (404) 625-2730.">
+<style>
+:root{
+  --accent:#1d4ed8;
+  --accent-hover:#1e40af;
+  --accent-tint:#eff4ff;
+  --text:#111827;
+  --muted:#4b5563;
+  --border:#e5e7eb;
+  --bg-alt:#f7f7f8;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:19px;
+  line-height:1.6;
+  color:var(--text);
+  background:var(--white);
+  padding-bottom:84px;
+}
+h1,h2,h3{margin:0 0 .5em;letter-spacing:-.01em;font-weight:700}
+h1{font-size:34px;line-height:1.15}
+h2{font-size:30px;line-height:1.2}
+h3{font-size:20px}
+p{margin:0 0 1em}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:56px 0}
+@media(min-width:800px){
+  section{padding:88px 0}
+  h1{font-size:50px}
+  h2{font-size:32px}
+  body{padding-bottom:0}
+  .sticky-call{display:none!important}
+}
+.alt{background:var(--bg-alt)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--text);color:#fff;padding:12px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:var(--white);
+  border-bottom:1px solid var(--border);
+}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{font-weight:800;font-size:19px;color:var(--text);text-decoration:none}
+nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0;align-items:center}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:48px}
+nav a:hover{color:var(--text)}
+@media(max-width:700px){nav ul li:not(.keep){display:none}}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:56px;padding:12px 26px;border-radius:10px;
+  font:inherit;font-size:18px;font-weight:700;text-decoration:none;
+  border:1px solid var(--accent);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.btn-solid{background:var(--accent);color:#fff}
+.btn-solid:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.btn-outline{background:transparent;color:var(--accent)}
+.btn-outline:hover{background:var(--accent-tint)}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.btn-row .btn{flex:1 1 220px}
+.btn-sm{min-height:48px;padding:10px 18px;font-size:17px}
+.btn:disabled{opacity:.7;cursor:wait}
+
+/* Hero */
+.hero{padding:64px 0 72px}
+.hero p.lead{font-size:21px;color:var(--muted);max-width:620px}
+@media(min-width:800px){.hero{padding:100px 0 110px}}
+
+/* Icons */
+.ico{
+  width:44px;height:44px;border-radius:12px;background:var(--accent-tint);
+  color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:16px;
+}
+.ico svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+
+/* Services */
+.grid3{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:700px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--white);border:1px solid var(--border);border-radius:12px;padding:26px;
+  transition:box-shadow .2s;
+}
+.card:hover{box-shadow:0 4px 14px rgba(17,24,39,.06)}
+.card p{color:var(--muted);margin:0}
+.section-head{margin-bottom:36px}
+.section-head p{color:var(--muted);margin:0}
+
+/* Steps */
+.steps{display:grid;gap:28px;grid-template-columns:1fr}
+@media(min-width:700px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step-num{
+  width:40px;height:40px;border-radius:50%;border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted);margin-bottom:14px;
+}
+.step p{color:var(--muted);margin:0}
+
+/* Contact */
+.contact{display:grid;gap:48px;grid-template-columns:1fr}
+@media(min-width:850px){.contact{grid-template-columns:1fr 1fr;align-items:start}}
+.big-phone{
+  display:inline-block;font-size:32px;font-weight:800;color:var(--accent);
+  text-decoration:none;margin:8px 0 16px;min-height:48px;
+}
+.muted{color:var(--muted)}
+form.quote{display:grid;gap:16px}
+.field label{display:block;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{
+  width:100%;font:inherit;font-size:18px;color:var(--text);
+  padding:12px 14px;border:1px solid #9ca3af;border-radius:10px;min-height:56px;background:#fff;
+}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.field .err{color:#b42318;font-size:16px;margin-top:6px;display:none}
+.field.invalid .err{display:block}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#b42318}
+.hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.notice{padding:16px 18px;border-radius:10px;font-size:18px;display:none}
+.notice.ok{display:block;background:#ecfdf3;color:#067647;border:1px solid #abefc6}
+.notice.fail{display:block;background:#fef3f2;color:#b42318;border:1px solid #fecdca}
+
+/* Footer */
+footer{border-top:1px solid var(--border);padding:28px 0;font-size:17px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer strong{color:var(--text)}
+footer a{color:var(--text);display:inline-flex;align-items:center;min-height:48px;font-weight:700}
+
+/* Sticky mobile call bar */
+.sticky-call{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;
+  padding:10px 16px;border-top:1px solid var(--border);
+}
+.sticky-call .btn{width:100%}
+</style>
+</head>
+<body>
+<div role="note" style="background:#111827;color:#ffffff;font:600 16px/1.4 system-ui,Segoe UI,Roboto,sans-serif;padding:6px 16px;text-align:center;position:relative;z-index:1000">Free website preview made for Good Neighbor Plumbing llc by Zorlo &middot; Not the official site yet &middot; <a href="https://sites.zorlo.us/get-started.html" style="color:#fbbf24;display:inline-block;padding:12px 4px">Get your own</a></div>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Good Neighbor Plumbing LLC</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="keep"><a class="btn btn-solid btn-sm" href="tel:+14046252730">Call (404) 625-2730</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>Trusted Plumbing Help in Cartersville, GA</h1>
+      <p class="lead">Leaks, clogs, water heaters and more. Friendly, reliable plumbing service for your home.</p>
+      <div class="btn-row">
+        <a class="btn btn-solid" href="tel:+14046252730">Call Now</a>
+        <a class="btn btn-outline" href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Our Services</h2>
+        <p>Common plumbing work for homes around Cartersville.</p>
+      </div>
+      <div class="grid3" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>How It Works</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h3>Call or send the form</h3><p>Tell us what is going on.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>We talk about what you need</h3><p>We listen and explain your options.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>We get the job done</h3><p>Our team completes the work carefully.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap contact">
+      <div>
+        <h2>Contact Us</h2>
+        <p class="muted">The fastest way to reach us is by phone.</p>
+        <a class="big-phone" href="tel:+14046252730">(404) 625-2730</a>
+        <p class="muted">Serving Cartersville and nearby.</p>
+      </div>
+      <div>
+        <h3>Get a free quote</h3>
+        <form class="quote" id="quote-form" novalidate>
+          <div class="field" data-field="name">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <div class="err">Please enter your name.</div>
+          </div>
+          <div class="field" data-field="phone">
+            <label for="f-phone">Phone number</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+            <div class="err">Please enter a phone number.</div>
+          </div>
+          <div class="field" data-field="service">
+            <label for="f-service">What do you need help with?</label>
+            <select id="f-service" name="service" required>
+              <option value="">Choose one</option>
+              <option>Leak repair</option>
+              <option>Drain cleaning</option>
+              <option>Water heater</option>
+              <option>Toilet repair</option>
+              <option>Faucet or fixture</option>
+              <option>Other</option>
+            </select>
+            <div class="err">Please choose a service.</div>
+          </div>
+          <div class="field">
+            <label for="f-message">Message (optional)</label>
+            <textarea id="f-message" name="message"></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label>Leave this empty<input type="text" name="website_hp" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <button class="btn btn-solid" type="submit" id="submit-btn">Send My Request</button>
+          <div class="notice" id="notice" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><strong>Good Neighbor Plumbing LLC</strong></span>
+    <span>Cartersville, GA</span>
+    <a href="tel:+14046252730">(404) 625-2730</a>
+    <span>&copy; <span id="yr"></span> Good Neighbor Plumbing LLC</span>
+  </div>
+</footer>
+
+<div class="sticky-call">
+  <a class="btn btn-solid" href="tel:+14046252730">Call (404) 625-2730</a>
+</div>
+
+<script>
+(function(){
+  var BUSINESS = 'Good Neighbor Plumbing LLC';
+  var ENDPOINT = 'https://venox.app.n8n.cloud/webhook/site-lead';
+
+  var icons = {
+    leak:'<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
+    drain:'<path d="M4 6h16M7 6v4M17 6v4M5 14h14M9 14v6M15 14v6"/>',
+    heater:'<rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 8h4M10 12h4"/>',
+    toilet:'<path d="M7 3h10v6H7zM6 9h12v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4z"/>',
+    faucet:'<path d="M6 10h8v4H6zM14 12h4a3 3 0 0 1 0 6h-2M9 4h4"/>',
+    pipe:'<path d="M4 9h16v6H4zM8 9V5M16 15v4"/>'
+  };
+  function svg(k){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+icons[k]+'</svg>';}
+
+  var services = [
+    {i:'leak', t:'Leak Repair', d:'Finding and fixing leaks inside and outside your home.'},
+    {i:'drain', t:'Drain Cleaning', d:'Clearing clogged sinks, tubs, showers and drains.'},
+    {i:'heater', t:'Water Heaters', d:'Repair and replacement of tank and tankless units.'},
+    {i:'toilet', t:'Toilet Repair', d:'Fixing running, leaking or clogged toilets.'},
+    {i:'faucet', t:'Faucets & Fixtures', d:'Installation and repair of sinks, faucets and fixtures.'},
+    {i:'pipe', t:'Pipe Repair', d:'Repair and replacement of damaged water lines and pipes.'}
+  ];
+  var grid = document.getElementById('services-grid');
+  grid.innerHTML = services.map(function(s){
+    return '<div class="card"><div class="ico">'+svg(s.i)+'</div><h3>'+s.t+'</h3><p>'+s.d+'</p></div>';
+  }).join('');
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  var form = document.getElementById('quote-form');
+  var notice = document.getElementById('notice');
+  var btn = document.getElementById('submit-btn');
+
+  function validate(){
+    var ok = true;
+    form.querySelectorAll('[data-field]').forEach(function(f){
+      var input = f.querySelector('input,select');
+      var valid = input.value.trim() !== '';
+      if(input.name === 'phone' && valid){
+        valid = input.value.replace(/\D/g,'').length >= 10;
+      }
+      f.classList.toggle('invalid', !valid);
+      if(!valid){ ok = false; }
+    });
+    return ok;
+  }
+
+  function localDateString(d){
+    var y = d.getFullYear();
+    var m = String(d.getMonth()+1).padStart(2,'0');
+    var day = String(d.getDate()).padStart(2,'0');
+    return y+'-'+m+'-'+day;
+  }
+
+  function saveLocal(data){
+    try{
+      var list = JSON.parse(localStorage.getItem('leads')||'[]');
+      if(!Array.isArray(list)) list = [];
+      list.push(data);
+      localStorage.setItem('leads', JSON.stringify(list));
+    }catch(e){}
+  }
+
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    notice.className = 'notice';
+    notice.textContent = '';
+    if(!validate()){
+      var first = form.querySelector('.invalid input,.invalid select');
+      if(first) first.focus();
+      return;
+    }
+    var data = new URLSearchParams(new FormData(form));
+    data.set('business', BUSINESS);
+    data.set('page', location.href);
+
+    var record = {};
+    data.forEach(function(v,k){ record[k]=v; });
+    var now = new Date();
+    record.date = localDateString(now);
+    saveLocal(record);
+
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+
+    fetch(ENDPOINT, {method:'POST', mode:'no-cors', body:data})
+      .then(function(){
+        form.reset();
+        notice.className = 'notice ok';
+        notice.textContent = 'Thank you! We\'ll call you back soon.';
+      })
+      .catch(function(){
+        notice.className = 'notice fail';
+        notice.textContent = 'Sorry, something went wrong. Please call us at (404) 625-2730.';
+      })
+      .finally(function(){
+        btn.disabled = false;
+        btn.textContent = 'Send My Request';
+      });
+  });
+
+  form.querySelectorAll('input,select').forEach(function(el){
+    el.addEventListener('input', function(){
+      var f = el.closest('[data-field]');
+      if(f) f.classList.remove('invalid');
+    });
+  });
+})();
+</script>
+</body>
+</html>
