@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frank's Roofing Solutions | Roofing in Cartersville, GA</title>
+<meta name="description" content="Roof repair, roof replacement, leak repair and storm damage help in Cartersville, GA. Call Frank's Roofing Solutions at (678) 607-9377.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "name": "Frank's Roofing Solutions",
+  "telephone": "+1-678-607-9377",
+  "areaServed": "Cartersville, GA",
+  "address": { "@type": "PostalAddress", "addressLocality": "Cartersville", "addressRegion": "GA" }
+}
+</script>
+<style>
+  :root {
+    --accent: #b42318;
+    --accent-tint: #fdf1f0;
+    --text: #111827;
+    --muted: #4b5563;
+    --border: #e5e7eb;
+    --soft: #f7f7f8;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--white);
+    padding-bottom: 88px;
+  }
+  @media (min-width: 900px) { body { padding-bottom: 0; } }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .skip { position: absolute; left: -999px; top: 8px; }
+  .skip:focus { left: 8px; background: #fff; padding: 10px 14px; z-index: 100; border-radius: 8px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 88px 0; }
+  @media (max-width: 640px) { section { padding: 56px 0; } }
+  h1, h2, h3 { letter-spacing: -0.01em; margin: 0; }
+  h2 { font-size: 30px; font-weight: 700; margin-bottom: 16px; }
+  @media (max-width: 640px) { h2 { font-size: 26px; } }
+
+  /* Header */
+  header.site {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+  }
+  header.site .wrap {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    min-height: 76px;
+  }
+  .brand { font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; }
+  nav.menu { display: flex; align-items: center; gap: 24px; }
+  nav.menu a { color: var(--text); text-decoration: none; font-size: 18px; }
+  nav.menu a:hover { color: var(--accent); }
+  @media (max-width: 760px) { nav.menu a.hide-sm { display: none; } }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 56px; padding: 14px 26px; border-radius: 10px;
+    font: inherit; font-size: 19px; font-weight: 600;
+    text-decoration: none; cursor: pointer; border: 1px solid transparent;
+    transition: background .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .btn-solid { background: var(--accent); color: #fff; }
+  .btn-solid:hover { background: #912018; }
+  .btn-solid:disabled { opacity: .7; cursor: wait; }
+  .btn-outline { background: #fff; color: var(--accent); border-color: var(--accent); }
+  .btn-outline:hover { background: var(--accent-tint); }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+  /* Hero */
+  .hero { padding: 96px 0 88px; }
+  @media (max-width: 640px) { .hero { padding: 56px 0; } }
+  .hero h1 { font-size: 52px; line-height: 1.12; font-weight: 800; max-width: 760px; }
+  @media (max-width: 640px) { .hero h1 { font-size: 34px; } }
+  .hero p { font-size: 21px; color: var(--muted); max-width: 620px; margin: 20px 0 32px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .actions .btn { flex: 0 1 auto; }
+  @media (max-width: 640px) { .actions .btn { width: 100%; } }
+
+  /* Services */
+  .soft { background: var(--soft); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--white); border: 1px solid var(--border); border-radius: 12px;
+    padding: 26px; transition: box-shadow .2s ease;
+  }
+  .card:hover { box-shadow: 0 4px 14px rgba(17,24,39,.06); }
+  .icon {
+    width: 44px; height: 44px; border-radius: 12px; background: var(--accent-tint);
+    display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
+  }
+  .icon svg { width: 24px; height: 24px; stroke: var(--accent); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  .card h3 { font-size: 21px; font-weight: 700; margin-bottom: 8px; }
+  .card p { margin: 0; color: var(--muted); font-size: 18px; }
+
+  /* How it works */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  @media (max-width: 760px) { .steps { grid-template-columns: 1fr; gap: 24px; } }
+  .step-num {
+    width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; color: var(--text); margin-bottom: 14px;
+  }
+  .step h3 { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+  .step p { margin: 0; color: var(--muted); font-size: 18px; }
+
+  /* Contact */
+  .contact { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; }
+  @media (max-width: 860px) { .contact { grid-template-columns: 1fr; gap: 40px; } }
+  .contact > div > p { color: var(--muted); margin: 0 0 22px; }
+  .phone-big {
+    display: inline-flex; align-items: center; font-size: 34px; font-weight: 800; color: var(--accent);
+    text-decoration: none; margin-bottom: 14px; min-height: 48px;
+  }
+  .serving { color: var(--muted); margin: 0; }
+  form.quote { display: grid; gap: 16px; }
+  form.quote label { display: block; font-weight: 600; margin-bottom: 6px; }
+  form.quote input, form.quote select, form.quote textarea {
+    width: 100%; font: inherit; font-size: 19px; padding: 14px;
+    border: 1px solid #9ca3af; border-radius: 10px; background: #fff; color: var(--text);
+  }
+  form.quote textarea { resize: vertical; min-height: 110px; }
+  .field-error { color: var(--accent); font-size: 16px; margin-top: 6px; display: none; }
+  .field-error.show { display: block; }
+  .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .form-msg { padding: 16px 18px; border-radius: 10px; font-size: 18px; display: none; }
+  .form-msg.ok { display: block; background: #ecfdf3; color: #065f46; border: 1px solid #a7f3d0; }
+  .form-msg.err { display: block; background: var(--accent-tint); color: #7a1b14; border: 1px solid #f6c5c0; }
+  form.quote button[type="submit"] { width: 100%; }
+
+  /* Footer */
+  footer.site { border-top: 1px solid var(--border); padding: 28px 0; }
+  footer.site .wrap {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+    font-size: 17px; color: var(--muted);
+  }
+  footer.site strong { color: var(--text); }
+  footer.site a { color: var(--text); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; min-height: 48px; }
+
+  /* Mobile call bar */
+  .call-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    background: var(--white); border-top: 1px solid var(--border); padding: 12px 16px;
+  }
+  .call-bar a { width: 100%; }
+  @media (min-width: 900px) { .call-bar { display: none; } }
+</style>
+</head>
+<body>
+<div role="note" style="background:#111827;color:#ffffff;font:600 16px/1.4 system-ui,Segoe UI,Roboto,sans-serif;padding:6px 16px;text-align:center;position:relative;z-index:1000">Free website preview made for Frank's Roofing Solutions by Zorlo &middot; Not the official site yet &middot; <a href="https://sites.zorlo.us/get-started.html" style="color:#fbbf24;display:inline-block;padding:12px 4px">Get your own</a></div>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">Frank's Roofing Solutions</a>
+    <nav class="menu" aria-label="Main">
+      <a class="hide-sm" href="#services">Services</a>
+      <a class="hide-sm" href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-solid" href="tel:+16786079377" style="min-height:48px;padding:10px 18px;font-size:18px;">Call (678) 607-9377</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>Trusted Roofing Help in Cartersville, GA</h1>
+      <p>Repairs, replacements and storm damage work from a local crew. Call today or request a free quote.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="tel:+16786079377">Call Now (678) 607-9377</a>
+        <a class="btn btn-outline" href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="soft">
+    <div class="wrap">
+      <h2>Our Services</h2>
+      <div class="grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h3>Call or send the form</h3><p>Tell us what is going on with your roof.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>We talk about what you need</h3><p>We listen and explain your options in plain language.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>We get the job done</h3><p>Our team completes the work and keeps you informed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="soft">
+    <div class="wrap contact">
+      <div>
+        <h2>Contact Us</h2>
+        <p>Prefer to talk? Call us directly and we will help.</p>
+        <a class="phone-big" href="tel:+16786079377">(678) 607-9377</a>
+        <p class="serving">Serving Cartersville and nearby</p>
+      </div>
+      <div>
+        <form class="quote" id="quote-form" novalidate>
+          <div>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <div class="field-error" id="name-err">Please enter your name.</div>
+          </div>
+          <div>
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            <div class="field-error" id="phone-err">Please enter a phone number.</div>
+          </div>
+          <div>
+            <label for="service">Service needed</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Roof Repair</option>
+              <option>Roof Replacement</option>
+              <option>Leak Repair</option>
+              <option>Storm and Hail Damage</option>
+              <option>Roof Inspection</option>
+              <option>Gutters</option>
+              <option>Emergency Tarping</option>
+              <option>Other</option>
+            </select>
+            <div class="field-error" id="service-err">Please choose a service.</div>
+          </div>
+          <div>
+            <label for="message">Tell us about your roof</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <div class="hp-field" aria-hidden="true">
+            <label for="website_hp">Leave this field empty</label>
+            <input id="website_hp" name="website_hp" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn-solid" type="submit" id="submit-btn">Request My Free Quote</button>
+          <div class="form-msg" id="form-msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span><strong>Frank's Roofing Solutions</strong> · Cartersville, GA</span>
+    <a href="tel:+16786079377">(678) 607-9377</a>
+  </div>
+</footer>
+
+<div class="call-bar">
+  <a class="btn btn-solid" href="tel:+16786079377">Tap to Call (678) 607-9377</a>
+</div>
+
+<script>
+(function () {
+  var BUSINESS = "Frank's Roofing Solutions";
+  var ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>';
+  var services = [
+    { title: "Roof Repair", text: "Fixing missing shingles, damaged flashing and worn areas." },
+    { title: "Roof Replacement", text: "A complete new roof installed carefully from start to finish." },
+    { title: "Leak Repair", text: "Finding and stopping leaks before they cause more damage." },
+    { title: "Storm and Hail Damage", text: "Inspection and repair after severe weather." },
+    { title: "Roof Inspection", text: "A clear look at the condition of your roof and what it needs." },
+    { title: "Gutters", text: "Gutter repair and installation to protect your roof and home." }
+  ];
+  var grid = document.getElementById("services-grid");
+  services.forEach(function (s) {
+    var card = document.createElement("div");
+    card.className = "card";
+    var ic = document.createElement("div");
+    ic.className = "icon";
+    ic.innerHTML = ICON;
+    var h = document.createElement("h3");
+    h.textContent = s.title;
+    var p = document.createElement("p");
+    p.textContent = s.text;
+    card.appendChild(ic);
+    card.appendChild(h);
+    card.appendChild(p);
+    grid.appendChild(card);
+  });
+
+  var form = document.getElementById("quote-form");
+  var msg = document.getElementById("form-msg");
+  var btn = document.getElementById("submit-btn");
+
+  function showErr(id, show) {
+    document.getElementById(id + "-err").classList.toggle("show", show);
+  }
+
+  function digitsOnly(value) {
+    return value.replace(/\D/g, "");
+  }
+
+  function localDateString(d) {
+    var y = d.getFullYear();
+    var m = String(d.getMonth() + 1).padStart(2, "0");
+    var day = String(d.getDate()).padStart(2, "0");
+    return y + "-" + m + "-" + day;
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    msg.className = "form-msg";
+    msg.textContent = "";
+
+    var name = form.name.value.trim();
+    var phone = form.phone.value.trim();
+    var service = form.service.value;
+    var valid = true;
+
+    var nameBad = !name;
+    var phoneBad = digitsOnly(phone).length < 7;
+    var serviceBad = !service;
+
+    showErr("name", nameBad);
+    showErr("phone", phoneBad);
+    showErr("service", serviceBad);
+
+    if (nameBad || phoneBad || serviceBad) valid = false;
+
+    if (!valid) {
+      if (nameBad) form.name.focus();
+      else if (phoneBad) form.phone.focus();
+      else form.service.focus();
+      return;
+    }
+
+    var data = new URLSearchParams(new FormData(form));
+    data.set("business", BUSINESS);
+    data.set("page", location.href);
+
+    try {
+      var saved = [];
+      try {
+        saved = JSON.parse(localStorage.getItem("leads") || "[]");
+        if (!Array.isArray(saved)) saved = [];
+      } catch (parseErr) {
+        saved = [];
+      }
+      saved.push({ name: name, phone: phone, service: service, date: localDateString(new Date()) });
+      localStorage.setItem("leads", JSON.stringify(saved));
+    } catch (err) {}
+
+    btn.disabled = true;
+    btn.textContent = "Sending...";
+
+    fetch("https://venox.app.n8n.cloud/webhook/site-lead", { method: "POST", mode: "no-cors", body: data })
+      .then(function () {
+        msg.className = "form-msg ok";
+        msg.textContent = "Thank you! We'll call you back soon.";
+        form.reset();
+      })
+      .catch(function () {
+        msg.className = "form-msg err";
+        msg.textContent = "We could not send your request. Please call us at (678) 607-9377.";
+      })
+      .finally(function () {
+        btn.disabled = false;
+        btn.textContent = "Request My Free Quote";
+      });
+  });
+})();
+</script>
+</body>
+</html>
