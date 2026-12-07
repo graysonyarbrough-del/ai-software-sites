@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precision Electrical Systems LLC | Electrician in Cartersville, GA</title>
+<meta name="description" content="Precision Electrical Systems LLC provides residential and commercial electrical service in Cartersville, GA. Call (770) 548-0944.">
+<style>
+:root{
+  --accent:#c2410c;
+  --accent-hover:#a53609;
+  --accent-tint:#fff3ec;
+  --text:#111827;
+  --muted:#4b5563;
+  --border:#e5e7eb;
+  --bg-alt:#f7f7f8;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:19px;
+  line-height:1.6;
+  color:var(--text);
+  background:var(--white);
+  padding-bottom:0;
+}
+a{color:var(--accent)}
+img,svg{display:block}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px}
+.skip:focus{left:12px;background:#fff;padding:10px 14px;z-index:200;border:1px solid var(--border);border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;background:var(--white);
+  border-bottom:1px solid var(--border);
+}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.brand{font-weight:700;font-size:1.1rem;color:var(--text);text-decoration:none;letter-spacing:-.01em}
+.nav{display:flex;align-items:center;gap:24px}
+.nav a.link{color:var(--text);text-decoration:none;font-weight:500}
+.nav a.link:hover{color:var(--accent)}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:12px 24px;border-radius:10px;
+  font-size:1.05rem;font-weight:700;text-decoration:none;cursor:pointer;
+  border:1px solid transparent;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.btn-solid{background:var(--accent);color:#fff}
+.btn-solid:hover{background:var(--accent-hover)}
+.btn-outline{background:transparent;color:var(--accent);border-color:var(--accent)}
+.btn-outline:hover{background:var(--accent-tint)}
+.btn-block{width:100%}
+.btn:disabled{opacity:.7;cursor:not-allowed}
+
+/* Hero */
+.hero{padding:96px 0 88px;background:var(--white)}
+.hero h1{
+  font-size:clamp(32px,5.2vw,52px);line-height:1.12;margin:0 0 20px;
+  letter-spacing:-.02em;max-width:760px;font-weight:800;
+}
+.hero p.lead{font-size:1.2rem;color:var(--muted);margin:0 0 36px;max-width:620px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px}
+
+/* Sections */
+section.block{padding:88px 0}
+section.block.alt{background:var(--bg-alt)}
+h2{font-size:clamp(26px,3.4vw,30px);line-height:1.2;margin:0 0 36px;letter-spacing:-.015em;font-weight:800}
+
+/* Services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--white);border:1px solid var(--border);border-radius:12px;
+  padding:28px;transition:box-shadow .2s;
+}
+.card:hover{box-shadow:0 6px 18px rgba(17,24,39,.06)}
+.icon{
+  width:44px;height:44px;border-radius:12px;background:var(--accent-tint);
+  color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+}
+.icon svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.15rem;margin:0 0 8px;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:1rem;line-height:1.55}
+
+/* How it works */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:step}
+.step{padding:8px 0}
+.step .num{
+  font-size:1rem;font-weight:700;color:var(--muted);
+  border-bottom:2px solid var(--accent);display:inline-block;padding-bottom:4px;margin-bottom:14px;
+}
+.step h3{font-size:1.15rem;margin:0 0 6px;font-weight:700}
+.step p{margin:0;color:var(--muted);font-size:1rem}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.contact h2{margin-bottom:14px}
+.contact .sub{color:var(--muted);margin:0 0 24px}
+.bigphone{
+  display:inline-block;font-size:clamp(28px,4vw,38px);font-weight:800;
+  color:var(--accent);text-decoration:none;letter-spacing:-.01em;margin-bottom:14px;
+  min-height:48px;
+}
+.bigphone:hover{text-decoration:underline}
+.area{color:var(--muted);margin:0 0 6px}
+
+form.quote{display:grid;gap:18px}
+.field label{display:block;font-weight:600;margin-bottom:6px;font-size:1rem}
+.field input,.field select,.field textarea{
+  width:100%;font-size:1.05rem;padding:13px 14px;border:1px solid #9ca3af;border-radius:10px;
+  font-family:inherit;background:#fff;color:var(--text);min-height:50px;
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent);outline:3px solid var(--accent-tint)}
+.field .err{color:#b42318;font-size:.92rem;margin-top:4px;display:none}
+.field.invalid .err{display:block}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#b42318}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.status{padding:16px 18px;border-radius:10px;font-size:1.05rem;display:none}
+.status.ok{display:block;background:#ecfdf3;color:#065f46;border:1px solid #a7f3d0}
+.status.fail{display:block;background:#fef3f2;color:#912018;border:1px solid #fecdca}
+
+/* Footer */
+footer.site{border-top:1px solid var(--border);padding:32px 0;background:var(--white)}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;color:var(--muted)}
+footer.site strong{color:var(--text)}
+footer.site a{color:var(--accent);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}
+
+/* Mobile call bar */
+.callbar{display:none}
+
+/* Responsive */
+@media (max-width:900px){
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:640px){
+  body{font-size:19px}
+  .wrap{padding:0 20px}
+  .nav a.link{display:none}
+  .nav .btn{min-height:48px;padding:10px 16px;font-size:1rem}
+  .hero{padding:56px 0 52px}
+  .hero .actions .btn{width:100%}
+  section.block{padding:56px 0}
+  h2{margin-bottom:28px}
+  .grid3{grid-template-columns:1fr}
+  .card{padding:24px}
+  .callbar{
+    display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:var(--white);border-top:1px solid var(--border);padding:12px 16px;
+    box-shadow:0 -4px 14px rgba(0,0,0,.06);
+  }
+  .callbar .btn{width:100%;min-height:56px;font-size:1.1rem}
+  body{padding-bottom:92px}
+  footer.site .wrap{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<div role="note" style="background:#111827;color:#ffffff;font:600 16px/1.4 system-ui,Segoe UI,Roboto,sans-serif;padding:6px 16px;text-align:center;position:relative;z-index:1000">Free website preview made for Precision Electrical Systems LLC by Zorlo &middot; Not the official site yet &middot; <a href="https://sites.zorlo.us/get-started.html" style="color:#fbbf24;display:inline-block;padding:12px 4px">Get your own</a></div>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">Precision Electrical Systems LLC</a>
+    <nav class="nav" aria-label="Main">
+      <a class="link" href="#services">Services</a>
+      <a class="link" href="#how">How it works</a>
+      <a class="link" href="#contact">Contact</a>
+      <a class="btn btn-solid" href="tel:+17705480944" aria-label="Call (770) 548-0944">Call (770) 548-0944</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>Reliable Electrical Service in Cartersville, GA</h1>
+      <p class="lead">Repairs, upgrades, and installations done right, for your home or business.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="tel:+17705480944">Call Now</a>
+        <a class="btn btn-outline" href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="services">
+    <div class="wrap">
+      <h2>Our Services</h2>
+      <div class="grid3" id="serviceGrid"></div>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step"><span class="num">1.</span><h3>Call or send the form</h3><p>Tell us what you need, in your own words.</p></div>
+        <div class="step"><span class="num">2.</span><h3>We talk about what you need</h3><p>We listen, ask a few questions, and explain your options.</p></div>
+        <div class="step"><span class="num">3.</span><h3>We get the job done</h3><p>Our electricians complete the work safely and carefully.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2>Contact us</h2>
+        <p class="sub">Prefer to talk? Give us a call and we will help you right away.</p>
+        <a class="bigphone" href="tel:+17705480944">(770) 548-0944</a>
+        <p class="area">Serving Cartersville and nearby</p>
+      </div>
+
+      <div>
+        <form class="quote" id="quoteForm" novalidate>
+          <div class="field" id="f-name">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <div class="err">Please enter your name.</div>
+          </div>
+          <div class="field" id="f-phone">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            <div class="err">Please enter a phone number.</div>
+          </div>
+          <div class="field" id="f-service">
+            <label for="service">What do you need?</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Repair or troubleshooting</option>
+              <option>Panel upgrade</option>
+              <option>Outlets, switches or lighting</option>
+              <option>EV charger installation</option>
+              <option>Generator hookup</option>
+              <option>Commercial electrical</option>
+              <option>Other</option>
+            </select>
+            <div class="err">Please choose a service.</div>
+          </div>
+          <div class="field">
+            <label for="message">Tell us more (optional)</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <div class="hp" tabindex="-1" aria-hidden="true">
+            <label>Leave this field empty<input type="text" name="website_hp" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <button class="btn btn-solid btn-block" type="submit" id="submitBtn">Send my request</button>
+          <div class="status" id="status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><strong>Precision Electrical Systems LLC</strong><br>Cartersville, GA</div>
+    <div>Phone: <a href="tel:+17705480944">(770) 548-0944</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-solid" href="tel:+17705480944">Call (770) 548-0944</a>
+</div>
+
+<script>
+(function(){
+  var ICONS = {
+    wrench: '<path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8z"/><path d="M3 21l6-6"/>',
+    panel: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h6M9 12h6M9 17h3"/>',
+    plug: '<path d="M9 2v6M15 2v6"/><path d="M6 8h12v4a6 6 0 0 1-12 0z"/><path d="M12 18v4"/>',
+    bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3z"/>',
+    car: '<path d="M5 16l1.5-5a2 2 0 0 1 2-1.5h7a2 2 0 0 1 2 1.5L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><path d="M7 20v1M17 20v1"/><path d="M13 9l-2 3h3l-2 3"/>',
+    bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>'
+  };
+  var SERVICES = [
+    {icon:'wrench', title:'Repairs and troubleshooting', text:'We find the cause of dead outlets, flickering lights and tripped breakers.'},
+    {icon:'panel', title:'Panel upgrades', text:'Updating your breaker panel for safety and enough power for your home.'},
+    {icon:'plug', title:'Outlets, switches and GFCI', text:'New outlets, switches and safety protection installed neatly.'},
+    {icon:'bulb', title:'Lighting installation', text:'Indoor, outdoor and recessed lighting, installed to look good and work well.'},
+    {icon:'car', title:'EV charger installation', text:'Home charging installed for your electric vehicle.'},
+    {icon:'bolt', title:'Generator hookups', text:'Standby and portable generator connections done safely.'}
+  ];
+  var grid = document.getElementById('serviceGrid');
+  SERVICES.forEach(function(s){
+    var c = document.createElement('div');
+    c.className = 'card';
+    c.innerHTML = '<div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true">'+ICONS[s.icon]+'</svg></div>'
+      + '<h3></h3><p></p>';
+    c.querySelector('h3').textContent = s.title;
+    c.querySelector('p').textContent = s.text;
+    grid.appendChild(c);
+  });
+
+  var form = document.getElementById('quoteForm');
+  var status = document.getElementById('status');
+  var submitBtn = document.getElementById('submitBtn');
+  var required = ['name','phone','service'];
+
+  function setInvalid(id, bad){
+    var wrap = document.getElementById('f-'+id);
+    if(wrap) wrap.classList.toggle('invalid', bad);
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok = true;
+    required.forEach(function(id){
+      var el = form.elements[id];
+      var bad = !el.value.trim();
+      setInvalid(id, bad);
+      if(bad && ok){ el.focus(); ok = false; }
+    });
+    if(!ok){ status.className='status fail'; status.textContent='Please fill in the highlighted fields.'; return; }
+
+    var data = new URLSearchParams(new FormData(form));
+    data.set('business', 'Precision Electrical Systems LLC');
+    data.set('page', location.href);
+
+    try{
+      var saved = JSON.parse(localStorage.getItem('leads') || '[]');
+      if(!Array.isArray(saved)) saved = [];
+      saved.push({name:form.elements.name.value, phone:form.elements.phone.value, service:form.elements.service.value, message:form.elements.message.value, date:new Date().toLocaleString()});
+      localStorage.setItem('leads', JSON.stringify(saved));
+    }catch(err){}
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+
+    fetch('https://venox.app.n8n.cloud/webhook/site-lead', {method:'POST', mode:'no-cors', body:data})
+      .then(function(){
+        status.className='status ok';
+        status.textContent='Thank you! We\'ll call you back soon.';
+        form.reset();
+      })
+      .catch(function(){
+        status.className='status fail';
+        status.textContent='Sorry, we could not send your request. Please call (770) 548-0944 instead.';
+      })
+      .then(function(){
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send my request';
+      });
+  });
+
+  required.forEach(function(id){
+    form.elements[id].addEventListener('input', function(){ setInvalid(id, false); });
+  });
+})();
+</script>
+</body>
+</html>
