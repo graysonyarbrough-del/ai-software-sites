@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miller Electric | Electrician in Cartersville, GA</title>
+<meta name="description" content="Miller Electric provides residential and commercial electrical services in Cartersville, GA. Call (770) 386-6476.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Electrician","name":"Miller Electric","telephone":"+1-770-386-6476","address":{"@type":"PostalAddress","addressLocality":"Cartersville","addressRegion":"GA","addressCountry":"US"}}
+</script>
+<style>
+:root{
+  --accent:#c2410c;
+  --accent-tint:#fff1e8;
+  --accent-dark:#9a3412;
+  --text:#111827;
+  --muted:#4b5563;
+  --border:#e5e7eb;
+  --soft:#f7f7f8;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:19px;
+  line-height:1.6;
+  color:var(--text);
+  background:var(--white);
+}
+h1,h2,h3{margin:0 0 .5em;letter-spacing:-.01em;line-height:1.15;color:var(--text)}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:30px;font-weight:700}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em}
+a{color:var(--accent)}
+.container{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.soft{background:var(--soft)}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:12px 18px;z-index:300}
+.skip:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:56px;padding:12px 26px;border-radius:10px;
+  font:inherit;font-size:19px;font-weight:700;text-decoration:none;cursor:pointer;
+  border:1px solid transparent;transition:background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-outline{background:transparent;color:var(--accent);border-color:var(--accent)}
+.btn-outline:hover{background:var(--accent-tint)}
+.btn svg{width:22px;height:22px}
+
+header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--border)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1080px;margin:0 auto;padding:12px 24px;min-height:76px}
+.brand{font-weight:800;font-size:22px;color:var(--text);text-decoration:none}
+.brand span{color:var(--accent)}
+nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+nav a{display:inline-flex;align-items:center;min-height:48px;padding:0 14px;color:var(--text);text-decoration:none;font-weight:600;border-radius:8px}
+nav a:hover{background:var(--soft)}
+.header-call{min-height:52px;padding:10px 20px;font-size:18px}
+
+.hero{padding:96px 0 88px}
+.hero p.lead{font-size:21px;color:var(--muted);max-width:620px;margin-bottom:32px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:14px}
+
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:28px;transition:box-shadow .2s}
+.card:hover{box-shadow:0 6px 18px rgba(17,24,39,.06)}
+.icon-box{width:44px;height:44px;border-radius:12px;background:var(--accent-tint);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.icon-box svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--muted);margin:0;font-size:18px}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.step{border-top:1px solid var(--border);padding-top:20px}
+.step .num{font-size:15px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.step p{color:var(--muted);margin:0}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.big-phone{display:inline-flex;align-items:center;min-height:56px;font-size:40px;font-weight:800;color:var(--accent);text-decoration:none;margin:12px 0 16px}
+.serving{color:var(--muted)}
+form{display:grid;gap:16px}
+label{font-weight:600;display:block;margin-bottom:6px}
+input,select,textarea{
+  width:100%;font:inherit;font-size:18px;padding:14px 16px;min-height:52px;
+  border:1px solid #9ca3af;border-radius:10px;background:#fff;color:var(--text);
+}
+textarea{min-height:120px;resize:vertical}
+.hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.err{color:#b42318;font-size:16px;min-height:0;display:none}
+.form-msg{padding:16px;border-radius:10px;font-weight:600;display:none}
+.form-msg.ok{display:block;background:#ecfdf3;color:#065f46;border:1px solid #a6f4c5}
+.form-msg.fail{display:block;background:#fef3f2;color:#912018;border:1px solid #fecdca}
+
+footer{border-top:1px solid var(--border);padding:32px 0;color:var(--muted)}
+.footer-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer a{color:var(--text);font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+
+.mobile-bar{display:none}
+
+@media (max-width:860px){
+  body{font-size:18px}
+  section{padding:56px 0}
+  h2{font-size:26px}
+  nav{display:none}
+  .header-inner{justify-content:space-between}
+  .services-grid,.steps{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr;gap:40px}
+  .hero{padding:64px 0 56px}
+  .hero-buttons .btn{width:100%}
+  .mobile-bar{
+    display:block;position:fixed;bottom:0;left:0;right:0;z-index:150;
+    background:#fff;border-top:1px solid var(--border);padding:12px 16px;
+  }
+  .mobile-bar .btn{width:100%}
+  body{padding-bottom:88px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div role="note" style="background:#111827;color:#ffffff;font:600 16px/1.4 system-ui,Segoe UI,Roboto,sans-serif;padding:6px 16px;text-align:center;position:relative;z-index:1000">Free website preview made for Miller Electric by Zorlo &middot; Not the official site yet &middot; <a href="https://sites.zorlo.us/get-started.html" style="color:#fbbf24;display:inline-block;padding:12px 4px">Get your own</a></div>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header>
+  <div class="header-inner">
+    <a class="brand" href="#top">Miller <span>Electric</span></a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-call" href="tel:+17703866476">Call (770) 386-6476</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <h1>Electrician in Cartersville, GA</h1>
+      <p class="lead">Safe, dependable electrical work for homes and businesses. Call us to talk about your project or problem.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="tel:+17703866476">Call Now</a>
+        <a class="btn btn-outline" href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="container">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step"><div class="num">1.</div><h3>Call or send the form</h3><p>Tell us what you need in plain words.</p></div>
+        <div class="step"><div class="num">2.</div><h3>We talk about the job</h3><p>We listen, look at the work and explain your options.</p></div>
+        <div class="step"><div class="num">3.</div><h3>We get the job done</h3><p>We complete the work safely and clean up afterward.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>Talk to us today</h2>
+        <p>Prefer to speak with someone directly? Give us a call.</p>
+        <a class="big-phone" href="tel:+17703866476">(770) 386-6476</a>
+        <p class="serving">Serving Cartersville and nearby.</p>
+      </div>
+      <div>
+        <form id="lead-form" novalidate>
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <div class="err" id="err-name">Please enter your name.</div>
+          </div>
+          <div>
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            <div class="err" id="err-phone">Please enter a phone number.</div>
+          </div>
+          <div>
+            <label for="service">What do you need help with?</label>
+            <select id="service" name="service" required></select>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <input class="hp" type="text" name="website_hp" tabindex="-1" aria-hidden="true" autocomplete="off">
+          <button class="btn btn-primary" type="submit" id="submit-btn">Request a Free Quote</button>
+          <div class="form-msg" id="form-msg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <span>Miller Electric · Cartersville, GA</span>
+    <a href="tel:+17703866476">(770) 386-6476</a>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="tel:+17703866476">Call (770) 386-6476</a>
+</div>
+
+<script>
+(function(){
+  var BUSINESS = 'Miller Electric';
+  var ICON = {
+    wrench:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/>',
+    bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    plug:'<path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/>',
+    bulb:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',
+    car:'<path d="M5 17h14M6 17l1.5-5h9L18 17M5 17v2M19 17v2M7 12l2-5h6l2 5"/>',
+    shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>'
+  };
+  var SERVICES = [
+    {icon:'wrench', title:'Repairs & troubleshooting', text:'Flickering lights, tripping breakers and dead outlets, diagnosed and fixed.'},
+    {icon:'bolt', title:'Panel upgrades', text:'Breaker panel replacement and upgrades to keep your home safe.'},
+    {icon:'plug', title:'Outlets, switches & GFCI', text:'New outlets, switches and GFCI protection for kitchens, baths and outdoors.'},
+    {icon:'bulb', title:'Lighting installation', text:'Indoor, outdoor and landscape lighting installed neatly.'},
+    {icon:'car', title:'EV charger installation', text:'Home charging stations installed with the right circuit and wiring.'},
+    {icon:'shield', title:'Commercial electrical', text:'Wiring, lighting and repairs for shops, offices and small businesses.'}
+  ];
+
+  var grid = document.getElementById('services-grid');
+  SERVICES.forEach(function(s){
+    var a = document.createElement('article');
+    a.className = 'card';
+    a.innerHTML = '<div class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true">'+ICON[s.icon]+'</svg></div><h3></h3><p></p>';
+    a.querySelector('h3').textContent = s.title;
+    a.querySelector('p').textContent = s.text;
+    grid.appendChild(a);
+  });
+
+  var select = document.getElementById('service');
+  ['Repairs & troubleshooting','Panel upgrades','Outlets, switches & GFCI','Lighting installation','EV charger installation','Commercial electrical','Other / not sure'].forEach(function(o){
+    var opt = document.createElement('option'); opt.textContent = o; select.appendChild(opt);
+  });
+
+  var form = document.getElementById('lead-form');
+  var msg = document.getElementById('form-msg');
+  var btn = document.getElementById('submit-btn');
+
+  function showErr(id, show){ document.getElementById(id).style.display = show ? 'block' : 'none'; }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var phone = form.phone.value.trim();
+    showErr('err-name', !name);
+    showErr('err-phone', !phone);
+    if(!name || !phone){
+      (name ? form.phone : form.name).focus();
+      return;
+    }
+    var data = new URLSearchParams(new FormData(form));
+    data.set('business', BUSINESS);
+    data.set('page', location.href);
+
+    try{
+      var saved = JSON.parse(localStorage.getItem('leads') || '[]');
+      if(!Array.isArray(saved)) saved = [];
+      saved.push({name:name, phone:phone, service:form.service.value, message:form.message.value, date:new Date().toString()});
+      localStorage.setItem('leads', JSON.stringify(saved));
+    }catch(err){}
+
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    fetch('https://venox.app.n8n.cloud/webhook/site-lead', {method:'POST', mode:'no-cors', body:data})
+      .then(function(){
+        msg.className = 'form-msg ok';
+        msg.textContent = "Thank you! We'll call you back soon.";
+        form.reset();
+      })
+      .catch(function(){
+        msg.className = 'form-msg fail';
+        msg.textContent = 'Sorry, we could not send your request. Please call (770) 386-6476 instead.';
+      })
+      .finally(function(){
+        btn.disabled = false;
+        btn.textContent = 'Request a Free Quote';
+      });
+  });
+})();
+</script>
+</body>
+</html>
