@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noble Roofing and Restoration | Roofing in Acworth, GA</title>
+<meta name="description" content="Roof repair, roof replacement, and storm damage restoration in Acworth, GA. Call (678) 292-8153 for a free inspection.">
+<style>
+  :root{
+    --accent:#b42318;
+    --accent-tint:#fdeceb;
+    --text:#111827;
+    --muted:#4b5563;
+    --border:#e5e7eb;
+    --bg-soft:#f7f7f8;
+    --white:#ffffff;
+    --radius-card:12px;
+    --radius-btn:10px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none!important}}
+  body{
+    margin:0;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:19px;
+    line-height:1.6;
+    color:var(--text);
+    background:var(--white);
+    padding-bottom:80px;
+  }
+  a{color:var(--accent)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:12px;z-index:100}
+  .skip:focus{left:8px}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;background:var(--white);
+    border-bottom:1px solid var(--border);
+  }
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap;padding:10px 0}
+  .brand{font-weight:700;font-size:1.15rem;color:var(--text);text-decoration:none;letter-spacing:-0.01em}
+  nav ul{list-style:none;display:flex;gap:6px 24px;margin:0;padding:0;flex-wrap:wrap}
+  nav a{color:var(--text);text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:48px;padding:0 4px}
+  nav a:hover{color:var(--accent)}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:52px;padding:12px 24px;border-radius:var(--radius-btn);
+    font-size:1.05rem;font-weight:600;text-decoration:none;cursor:pointer;
+    border:1px solid transparent;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .btn-solid{background:var(--accent);color:#fff}
+  .btn-solid:hover{filter:brightness(.92)}
+  .btn-outline{background:var(--white);color:var(--accent);border-color:var(--accent)}
+  .btn-outline:hover{background:var(--accent-tint)}
+  .btn:disabled{opacity:.7;cursor:wait}
+
+  /* Hero */
+  .hero{padding:88px 0 96px}
+  .hero h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.12;letter-spacing:-0.02em;margin:0 0 20px;font-weight:700;max-width:780px}
+  .hero p{font-size:1.2rem;color:var(--muted);max-width:620px;margin:0 0 36px}
+  .actions{display:flex;flex-wrap:wrap;gap:16px}
+
+  section{padding:88px 0}
+  section.soft{background:var(--bg-soft)}
+  h2{font-size:clamp(1.65rem,4vw,1.9rem);letter-spacing:-0.015em;margin:0 0 16px;font-weight:700;line-height:1.2}
+  .lead{color:var(--muted);margin:0 0 40px;max-width:640px}
+
+  /* Services */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-card);padding:28px;transition:box-shadow .2s}
+  .card:hover{box-shadow:0 6px 18px rgba(17,24,39,.06)}
+  .icon{width:44px;height:44px;border-radius:10px;background:var(--accent-tint);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:1.15rem;margin:0 0 8px;font-weight:700}
+  .card p{margin:0;color:var(--muted);font-size:1rem}
+
+  /* How it works */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;list-style:none;padding:0;margin:0}
+  .steps li{border-top:2px solid var(--text);padding-top:20px}
+  .num{font-weight:700;color:var(--muted);font-size:1rem;display:block;margin-bottom:8px}
+  .steps h3{margin:0 0 6px;font-size:1.2rem}
+  .steps p{margin:0;color:var(--muted);font-size:1rem}
+
+  /* Contact */
+  .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+  .bigphone{display:inline-flex;align-items:center;font-size:clamp(1.8rem,4.5vw,2.4rem);font-weight:700;color:var(--accent);text-decoration:none;margin:12px 0 16px;min-height:48px}
+  .contact p{color:var(--muted);margin:0 0 8px}
+  form{display:grid;gap:16px}
+  label{font-weight:600;display:block;margin-bottom:6px}
+  input,select,textarea{
+    width:100%;font:inherit;font-size:1.05rem;padding:14px;min-height:52px;
+    border:1px solid #9ca3af;border-radius:var(--radius-btn);background:#fff;color:var(--text);
+  }
+  textarea{min-height:120px;resize:vertical}
+  input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:2px solid var(--accent-tint)}
+  .field-error{color:var(--accent);font-size:.95rem;margin-top:4px;display:none}
+  .invalid .field-error{display:block}
+  .invalid input,.invalid select,.invalid textarea{border-color:var(--accent)}
+  .website_hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+  .form-msg{padding:16px;border-radius:var(--radius-btn);font-size:1.05rem;display:none}
+  .form-msg.ok{display:block;background:#ecfdf3;color:#067647;border:1px solid #abefc6}
+  .form-msg.err{display:block;background:var(--accent-tint);color:var(--accent);border:1px solid #fecdca}
+
+  /* Footer */
+  footer{border-top:1px solid var(--border);padding:32px 0;background:var(--white)}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;color:var(--muted)}
+  footer strong{color:var(--text)}
+  footer a{color:var(--text);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+
+  /* Mobile call bar */
+  .callbar{display:none;position:fixed;bottom:0;left:0;right:0;background:var(--white);border-top:1px solid var(--border);padding:12px 16px;z-index:60}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--accent);color:#fff;border-radius:var(--radius-btn);font-weight:700;text-decoration:none;font-size:1.1rem}
+
+  @media (max-width:900px){
+    .grid3{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:1fr;gap:28px}
+    .contact{grid-template-columns:1fr;gap:40px}
+  }
+  @media (max-width:640px){
+    body{font-size:18px}
+    section{padding:56px 0}
+    .hero{padding:56px 0 64px}
+    .grid3{grid-template-columns:1fr}
+    nav{display:none}
+    .actions .btn{width:100%}
+    .callbar{display:block}
+    body{padding-bottom:84px}
+  }
+</style>
+</head>
+<body>
+<div role="note" style="background:#111827;color:#ffffff;font:600 16px/1.4 system-ui,Segoe UI,Roboto,sans-serif;padding:6px 16px;text-align:center;position:relative;z-index:1000">Free website preview made for Noble Roofing and Restoration by Zorlo &middot; Not the official site yet &middot; <a href="https://sites.zorlo.us/get-started.html" style="color:#fbbf24;display:inline-block;padding:12px 4px">Get your own</a></div>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="#top">Noble Roofing and Restoration</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-solid" href="tel:+16782928153">Call (678) 292-8153</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <h1>Roofing repair and replacement in Acworth, GA</h1>
+      <p>Leaks, storm damage, or an aging roof? We will take a careful look and explain your options in plain language.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="tel:+16782928153">Call Now</a>
+        <a class="btn btn-outline" href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="services" class="soft">
+    <div class="wrap">
+      <h2>Our services</h2>
+      <p class="lead">Common roofing and restoration work for homes in the area.</p>
+      <div class="grid3" id="serviceGrid"></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="lead">Three simple steps from first call to finished roof.</p>
+      <ol class="steps">
+        <li><span class="num">1.</span><h3>Call or send the form</h3><p>Tell us what is happening with your roof.</p></li>
+        <li><span class="num">2.</span><h3>We talk about what you need</h3><p>We listen, ask a few questions, and explain your options.</p></li>
+        <li><span class="num">3.</span><h3>We get the job done</h3><p>We handle the work carefully and keep you informed.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="soft">
+    <div class="wrap contact">
+      <div>
+        <h2>Talk to us today</h2>
+        <p>Prefer to speak with someone directly? Give us a call.</p>
+        <a class="bigphone" href="tel:+16782928153">(678) 292-8153</a>
+        <p>Serving Acworth, GA and nearby.</p>
+      </div>
+      <div>
+        <form id="leadForm" novalidate>
+          <div class="field" data-field="name">
+            <label for="name">Your name *</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <div class="field-error">Please enter your name.</div>
+          </div>
+          <div class="field" data-field="phone">
+            <label for="phone">Phone number *</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            <div class="field-error">Please enter a phone number.</div>
+          </div>
+          <div class="field">
+            <label for="service">What do you need?</label>
+            <select id="service" name="service">
+              <option>Free roof inspection</option>
+              <option>Roof repair or leak</option>
+              <option>Roof replacement</option>
+              <option>Storm damage</option>
+              <option>Insurance claim help</option>
+              <option>Gutters</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <div class="website_hp" aria-hidden="true">
+            <label>Leave this empty <input name="website_hp" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <button class="btn btn-solid" type="submit" id="submitBtn">Get a Free Quote</button>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><strong>Noble Roofing and Restoration</strong> · Acworth, GA</span>
+    <a href="tel:+16782928153">(678) 292-8153</a>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+16782928153">Call (678) 292-8153</a></div>
+
+<script>
+(function(){
+  var BUSINESS = 'Noble Roofing and Restoration';
+  var ENDPOINT = 'https://venox.app.n8n.cloud/webhook/site-lead';
+  var ICON = {
+    replace:'<svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>',
+    repair:'<svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.6-.6-2.5z"/></svg>',
+    storm:'<svg viewBox="0 0 24 24"><path d="M17 17a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 6 17z"/><path d="M11 19l-1 3M15 19l-1 3"/></svg>',
+    leak:'<svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>',
+    inspect:'<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
+    gutter:'<svg viewBox="0 0 24 24"><path d="M3 5h18"/><path d="M5 5v4h14V5"/><path d="M12 9v10"/></svg>'
+  };
+  var services = [
+    {t:'Roof replacement', d:'A complete new roof when repairs are no longer enough.', i:ICON.replace},
+    {t:'Roof repair', d:'Fixing leaks, missing shingles, and worn areas.', i:ICON.repair},
+    {t:'Storm damage restoration', d:'Repairs after hail, wind, and fallen debris.', i:ICON.storm},
+    {t:'Emergency leak repair', d:'Quick response and temporary tarping to protect your home.', i:ICON.leak},
+    {t:'Roof inspections', d:'A careful look at your roof with honest advice.', i:ICON.inspect},
+    {t:'Gutters and downspouts', d:'Installation and repair to move water away from your home.', i:ICON.gutter}
+  ];
+  var grid = document.getElementById('serviceGrid');
+  services.forEach(function(s){
+    var c = document.createElement('div');
+    c.className = 'card';
+    var ic = document.createElement('div');
+    ic.className = 'icon';
+    ic.setAttribute('aria-hidden','true');
+    ic.innerHTML = s.i;
+    var h = document.createElement('h3');
+    h.textContent = s.t;
+    var p = document.createElement('p');
+    p.textContent = s.d;
+    c.appendChild(ic); c.appendChild(h); c.appendChild(p);
+    grid.appendChild(c);
+  });
+
+  var form = document.getElementById('leadForm');
+  var msg = document.getElementById('formMsg');
+  var btn = document.getElementById('submitBtn');
+
+  function validate(){
+    var ok = true;
+    ['name','phone'].forEach(function(id){
+      var el = document.getElementById(id);
+      var wrap = el.closest('.field');
+      var valid = el.value.trim().length > 0;
+      if(id === 'phone') valid = valid && el.value.replace(/\D/g,'').length >= 7;
+      wrap.classList.toggle('invalid', !valid);
+      if(!valid){ ok = false; }
+    });
+    return ok;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    msg.className = 'form-msg';
+    msg.textContent = '';
+    if(!validate()){
+      var first = form.querySelector('.invalid input');
+      if(first) first.focus();
+      return;
+    }
+    var data = new URLSearchParams(new FormData(form));
+    data.set('business', BUSINESS);
+    data.set('page', location.href);
+    try{
+      var saved = JSON.parse(localStorage.getItem('leads') || '[]');
+      if(!Array.isArray(saved)) saved = [];
+      saved.push({ at: new Date().toLocaleString(), name: form.name.value, phone: form.phone.value, service: form.service.value, message: form.message.value });
+      localStorage.setItem('leads', JSON.stringify(saved));
+    }catch(err){}
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    fetch(ENDPOINT, {method:'POST', mode:'no-cors', body:data})
+      .then(function(){
+        msg.className = 'form-msg ok';
+        msg.textContent = 'Thank you! We\u2019ll call you back soon.';
+        form.reset();
+      })
+      .catch(function(){
+        msg.className = 'form-msg err';
+        msg.textContent = 'Sorry, the form could not be sent. Please call us at (678) 292-8153.';
+      })
+      .then(function(){
+        btn.disabled = false;
+        btn.textContent = 'Get a Free Quote';
+      });
+  });
+})();
+</script>
+</body>
+</html>
