@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resistance Roofing LLC | Roofing in Acworth, GA</title>
+<meta name="description" content="Resistance Roofing LLC provides roof repair, roof replacement, leak repair and inspections in Acworth, GA. Call (470) 202-5007.">
+<style>
+  :root {
+    --accent: #b42318;
+    --accent-dark: #912018;
+    --accent-tint: #fdf0ef;
+    --text: #111827;
+    --muted: #4b5563;
+    --border: #e5e7eb;
+    --gray: #f7f7f8;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--white);
+  }
+  h1, h2, h3 { margin: 0 0 .5em; letter-spacing: -0.01em; line-height: 1.2; }
+  h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 800; }
+  h2 { font-size: clamp(26px, 3.5vw, 32px); font-weight: 700; }
+  h3 { font-size: 21px; font-weight: 700; }
+  p { margin: 0 0 1em; color: var(--muted); }
+  a { color: var(--accent); }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 88px 0; }
+  .gray { background: var(--gray); }
+  .skip-link { position: absolute; left: -999px; top: 0; background: #000; color: #fff; padding: 12px 18px; z-index: 100; }
+  .skip-link:focus { left: 0; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 52px; padding: 12px 26px; border-radius: 10px;
+    font: inherit; font-size: 18px; font-weight: 700; text-decoration: none;
+    border: 1px solid var(--accent); cursor: pointer;
+    transition: background .2s, color .2s, border-color .2s;
+  }
+  .btn-solid { background: var(--accent); color: #fff; }
+  .btn-solid:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+  .btn-outline { background: #fff; color: var(--accent); }
+  .btn-outline:hover { background: var(--accent-tint); }
+  .btn-block { width: 100%; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: #fff; border-bottom: 1px solid var(--border);
+  }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+  .brand { font-size: 20px; font-weight: 800; color: var(--text); text-decoration: none; }
+  .nav { display: flex; align-items: center; gap: 28px; }
+  .nav a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 17px; }
+  .nav a:hover { color: var(--accent); }
+  .header-call { min-height: 48px; padding: 10px 20px; font-size: 17px; }
+
+  /* Hero */
+  .hero { padding: 96px 0 88px; }
+  .hero p { font-size: 21px; max-width: 620px; margin-bottom: 32px; }
+  .hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; }
+
+  /* Services */
+  .section-head { margin-bottom: 40px; }
+  .grid { display: grid; gap: 24px; grid-template-columns: repeat(3, 1fr); }
+  .card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 28px; transition: box-shadow .2s; }
+  .card:hover { box-shadow: 0 6px 18px rgba(17,24,39,.06); }
+  .gray .card { border-color: var(--border); }
+  .icon-box {
+    width: 44px; height: 44px; border-radius: 10px;
+    background: var(--accent-tint); color: var(--accent);
+    display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
+  }
+  .icon-box svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  .card p { margin: 0; font-size: 18px; }
+
+  /* Steps */
+  .steps { display: grid; gap: 24px; grid-template-columns: repeat(3, 1fr); }
+  .step { border-top: 2px solid var(--border); padding-top: 22px; }
+  .step-num { font-size: 15px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
+
+  /* Contact */
+  .contact-grid { display: grid; gap: 56px; grid-template-columns: 1fr 1fr; align-items: start; }
+  .big-phone { display: inline-block; font-size: clamp(34px, 5vw, 46px); font-weight: 800; color: var(--accent); text-decoration: none; margin: 8px 0 20px; }
+  .contact-grid p { font-size: 19px; }
+  form { border: 1px solid var(--border); border-radius: 12px; padding: 32px; background: #fff; }
+  label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 17px; }
+  input, select, textarea {
+    width: 100%; font: inherit; font-size: 18px; padding: 12px 14px;
+    border: 1px solid #9ca3af; border-radius: 10px; margin-bottom: 18px; background: #fff; color: var(--text);
+  }
+  textarea { min-height: 110px; resize: vertical; }
+  .field-error { color: var(--accent); font-size: 15px; margin: -12px 0 14px; display: none; }
+  .field-error.show { display: block; }
+  .form-status { margin-top: 16px; font-size: 18px; font-weight: 600; display: none; padding: 14px 16px; border-radius: 10px; }
+  .form-status.show { display: block; }
+  .form-status.ok { background: #ecfdf3; color: #067647; }
+  .form-status.err { background: var(--accent-tint); color: var(--accent-dark); }
+  .hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+
+  footer { border-top: 1px solid var(--border); padding: 32px 0; font-size: 17px; color: var(--muted); }
+  .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center; }
+  footer a { color: var(--text); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; min-height: 48px; }
+
+  .call-bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 60; display: none; background: #fff; border-top: 1px solid var(--border); padding: 10px 16px; }
+  .call-bar a { display: flex; align-items: center; justify-content: center; min-height: 56px; background: var(--accent); color: #fff; border-radius: 10px; text-decoration: none; font-size: 19px; font-weight: 700; }
+
+  @media (max-width: 880px) {
+    .grid, .steps { grid-template-columns: 1fr 1fr; }
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 18px; }
+    section { padding: 56px 0; }
+    .hero { padding: 56px 0; }
+    .nav a.hide-mobile { display: none; }
+    .grid, .steps { grid-template-columns: 1fr; }
+    .hero-buttons .btn { width: 100%; }
+    .call-bar { display: block; }
+    body { padding-bottom: 84px; }
+    .nav { gap: 14px; }
+  }
+</style>
+</head>
+<body>
+<div role="note" style="background:#111827;color:#ffffff;font:600 16px/1.4 system-ui,Segoe UI,Roboto,sans-serif;padding:6px 16px;text-align:center;position:relative;z-index:1000">Free website preview made for Resistance Roofing LLC by Zorlo &middot; Not the official site yet &middot; <a href="https://sites.zorlo.us/get-started.html" style="color:#fbbf24;display:inline-block;padding:12px 4px">Get your own</a></div>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header>
+  <div class="container header-inner">
+    <a class="brand" href="#top">Resistance Roofing LLC</a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-mobile" href="#services">Services</a>
+      <a class="hide-mobile" href="#process">How it works</a>
+      <a class="hide-mobile" href="#contact">Contact</a>
+      <a class="btn btn-solid header-call" href="tel:+14702025007">Call (470) 202-5007</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <h1>Roofing repair and replacement in Acworth, GA</h1>
+      <p>Leaks, storm damage or an aging roof? Call Resistance Roofing and talk to a real person about what your roof needs.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-solid" href="tel:+14702025007">Call Now</a>
+        <a class="btn btn-outline" href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="gray" id="services">
+    <div class="container">
+      <div class="section-head"><h2>Our services</h2></div>
+      <div class="grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head"><h2>How it works</h2></div>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h3>Call or send the form</h3><p>Tell us what is happening with your roof.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>We talk about your needs</h3><p>We listen, ask a few questions and explain your options.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>We get the job done</h3><p>Our team completes the work and keeps your property tidy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gray" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>Get in touch</h2>
+        <p>The fastest way to reach us is by phone.</p>
+        <a class="big-phone" href="tel:+14702025007">(470) 202-5007</a>
+        <p>Serving Acworth and nearby, GA.</p>
+      </div>
+
+      <form id="lead-form" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <div class="field-error" id="name-error">Please enter your name.</div>
+
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+        <div class="field-error" id="phone-error">Please enter a phone number.</div>
+
+        <label for="service">What do you need?</label>
+        <select id="service" name="service"></select>
+
+        <label for="message">Message (optional)</label>
+        <textarea id="message" name="message"></textarea>
+
+        <div class="hp" aria-hidden="true">
+          <label for="website_hp">Leave this field empty</label>
+          <input id="website_hp" name="website_hp" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button class="btn btn-solid btn-block" type="submit" id="submit-btn">Request a free quote</button>
+        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span><strong>Resistance Roofing LLC</strong> · Acworth, GA</span>
+    <a href="tel:+14702025007">(470) 202-5007</a>
+  </div>
+</footer>
+
+<div class="call-bar"><a href="tel:+14702025007">Call (470) 202-5007</a></div>
+
+<script>
+(function () {
+  var BUSINESS = 'Resistance Roofing LLC';
+  var SERVICES = [
+    { title: 'Roof repair', text: 'Fixing damaged shingles, flashing and worn areas.', icon: '<path d="M4 18l8-12 8 12z"/><path d="M9 18v-4h6v4"/>' },
+    { title: 'Roof replacement', text: 'Full tear-off and a new roof when repairs are not enough.', icon: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/>' },
+    { title: 'Leak repair', text: 'Finding the source of a leak and stopping it.', icon: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>' },
+    { title: 'Storm and hail damage', text: 'Inspection and repair after wind, hail or falling limbs.', icon: '<path d="M7 16a4 4 0 0 1 0-8 5 5 0 0 1 10 1 3.5 3.5 0 0 1 0 7z"/><path d="M9 19l-1 2M13 19l-1 2"/>' },
+    { title: 'Roof inspection', text: 'A clear look at the condition of your roof.', icon: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>' },
+    { title: 'Gutters', text: 'Gutter repair and installation to protect your roof edge.', icon: '<path d="M4 6h16v4H4z"/><path d="M6 10v8M12 10v8M18 10v8"/>' }
+  ];
+  var SERVICE_OPTIONS = ['Roof repair', 'Roof replacement', 'Leak repair', 'Storm and hail damage', 'Roof inspection', 'Gutters', 'Not sure'];
+
+  var grid = document.getElementById('services-grid');
+  SERVICES.forEach(function (s) {
+    var card = document.createElement('div');
+    card.className = 'card';
+    card.innerHTML = '<div class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24">' + s.icon + '</svg></div><h3></h3><p></p>';
+    card.querySelector('h3').textContent = s.title;
+    card.querySelector('p').textContent = s.text;
+    grid.appendChild(card);
+  });
+
+  var select = document.getElementById('service');
+  SERVICE_OPTIONS.forEach(function (o) {
+    var opt = document.createElement('option');
+    opt.value = o; opt.textContent = o;
+    select.appendChild(opt);
+  });
+
+  var form = document.getElementById('lead-form');
+  var status = document.getElementById('form-status');
+  var btn = document.getElementById('submit-btn');
+
+  function setError(id, show) {
+    document.getElementById(id + '-error').classList.toggle('show', show);
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nameOk = form.name.value.trim().length > 0;
+    var phoneOk = form.phone.value.trim().length >= 7;
+    setError('name', !nameOk);
+    setError('phone', !phoneOk);
+    if (!nameOk || !phoneOk) {
+      (nameOk ? form.phone : form.name).focus();
+      return;
+    }
+
+    var data = new URLSearchParams(new FormData(form));
+    data.set('business', BUSINESS);
+    data.set('page', location.href);
+
+    try {
+      var saved = JSON.parse(localStorage.getItem('leads') || '[]');
+      if (!Array.isArray(saved)) saved = [];
+      saved.push({ name: form.name.value, phone: form.phone.value, service: form.service.value, message: form.message.value, date: new Date().toString() });
+      localStorage.setItem('leads', JSON.stringify(saved));
+    } catch (err) { /* storage unavailable or corrupt; ignore */ }
+
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+
+    fetch('https://venox.app.n8n.cloud/webhook/site-lead', { method: 'POST', mode: 'no-cors', body: data })
+      .then(function () {
+        status.className = 'form-status ok show';
+        status.textContent = 'Thank you! We\'ll call you back soon.';
+        form.reset();
+      })
+      .catch(function () {
+        status.className = 'form-status err show';
+        status.textContent = 'Sorry, the form could not be sent. Please call us at (470) 202-5007.';
+      })
+      .finally(function () {
+        btn.disabled = false;
+        btn.textContent = 'Request a free quote';
+      });
+  });
+})();
+</script>
+</body>
+</html>
